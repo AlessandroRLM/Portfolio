@@ -7,7 +7,7 @@
 - Spanish portfolio: https://alessandrorlm.github.io/Portfolio/
 - English portfolio: https://alessandrorlm.github.io/Portfolio/en/
 - GitHub: https://github.com/AlessandroRLM
-- LinkedIn: https://www.linkedin.com/in/alessandro-l%C3%B3pez-medina-559393333/
+- LinkedIn: https://www.linkedin.com/in/alessandro-lopez-medina
 - Email: alessandro.lopez.medina1@gmail.com
 
 ## Core Engineering Focus
