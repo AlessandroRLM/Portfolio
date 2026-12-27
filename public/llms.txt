@@ -1,0 +1,44 @@
+# Alessandro López Medina
+
+> Software Engineer based in Santiago, Chile (UTC-3), specializing in backend systems, software architecture, cloud infrastructure, CI/CD, and cross-platform web/desktop applications. Bilingual (Spanish native, English working proficiency). Open to full-time Software Engineering roles and nearshore/remote staff augmentation.
+
+## Canonical URLs
+
+- Spanish portfolio: https://alessandrorlm.github.io/Portfolio/
+- English portfolio: https://alessandrorlm.github.io/Portfolio/en/
+- GitHub: https://github.com/AlessandroRLM
+- LinkedIn: https://www.linkedin.com/in/alessandro-l%C3%B3pez-medina-559393333/
+- Email: alessandro.lopez.medina1@gmail.com
+
+## Core Engineering Focus
+
+- **Backend Systems & Integrations:** Reliable distributed integrations, transactional outbox patterns with backoff/dead-letter queues, GraphQL/REST batching, state machines, and production security hardening.
+- **Cloud Infrastructure & CI/CD:** Terraform provisioning on Google Cloud Platform (Cloud Run, Cloud Workflows), blue/green atomic deployments, PR preview environments, affected-target CI optimization, and idempotent operational tooling.
+- **Web & Cross-Platform Applications:** TypeScript/React (TanStack Start on Cloudflare Workers with hexagonal architecture) and Flutter/Dart AOT desktop/mobile engineering.
+- **Architecture & Engineering Practices:** Architecture Decision Records (MADR), contract-driven internal libraries, profiling before optimization, and behavior-focused testing.
+
+## Core Technical Stack
+
+- Languages: Python, TypeScript, Go, Dart, SQL
+- Backend & Web: Django / DRF, React, TanStack Start, Cloudflare Workers, PostgreSQL, Odoo ERP (production business integrations)
+- Cross-Platform: Flutter (mobile and Linux desktop AOT, GTK3 native channels)
+- Cloud & Delivery: Google Cloud Platform, Terraform, Docker, GitHub Actions, CI/CD
+
+## Production Experience
+
+### Software Engineer — Ironside Fitness (2025–Present, Santiago, Chile)
+- Refactored multi-country e-commerce pre-order synchronization across Chile, Argentina, and Mexico using diff-first GraphQL batching and an outbox with backoff/dead-letter handling, reducing typical run duration from ~25 minutes to 0.4–1.9 seconds (>99.8% reduction).
+- Provisioned multi-environment GCP infrastructure with Terraform, Cloud Workflows, and Cloud Run using blue/green atomic releases and PR preview environments; optimized local pre-push checks from 696 s to 81 s.
+- Designed and shipped an HMAC-signed order-tracking application (state-machine backend API + TanStack Start frontend on Cloudflare Workers with hexagonal architecture and fail-closed CAPTCHA).
+- Patched a production authentication vulnerability using constant-time comparison (`hmac.compare_digest`), caught multi-company permission and overselling defects pre-release, and established the team's ADR practice (35 MADR records).
+
+## Selected Projects
+
+- **SwitchHosts Flutter (`AlessandroRLM/switchhosts-flutter`):** Linux AOT port of SwitchHosts v4.3.0 verified with a 68-case differential oracle and real binary/UI harness. Cut idle `Private_Dirty` memory ~70% vs Electron/Tauri (`57.0 MB` vs `206.9 MB` / `185.8 MB`) and reduced 50,000-line search from `798 ms` to `46 ms` (`>10 s` to `90 ms` worst case) after profiling.
+  - Repository: https://github.com/AlessandroRLM/switchhosts-flutter
+- **Bazar Matías — Custom ERP (`AlessandroRLM/BazarMatias`):** Inventory, sales, supplier, and administration management platform built with Django/DRF, PostgreSQL, React, TypeScript, and Docker.
+  - Repository: https://github.com/AlessandroRLM/BazarMatias
+- **Cloud Infrastructure & Services Lab (`AlessandroRLM/infraestructura-y-servicios-cloud`):** Go services and cloud infrastructure patterns for containerized deployments.
+  - Repository: https://github.com/AlessandroRLM/infraestructura-y-servicios-cloud
+- **Wave — Multi-Platform Music Streaming:** Cross-platform Flutter client backed by Django, PostgreSQL, and AWS S3 media delivery.
+- **Simulated Clinical Record:** Educational clinical record web platform built for medical students with Python, Django, PostgreSQL, and Docker.

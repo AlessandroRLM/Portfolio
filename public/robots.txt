@@ -1,9 +1,9 @@
-# Robots.txt for alessandrolopez.dev
-# https://www.robotstxt.org/robotstxt.html
+# Robots.txt for https://alessandrorlm.github.io/Portfolio/
+# Note: For GitHub Pages project sites, crawlers also check the root domain
+# (https://alessandrorlm.github.io/robots.txt). Mirror this file there or
+# attach a custom domain so robots.txt is served at the origin root.
 
-# Allow all crawlers
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://alessandrolopez.dev/sitemap.xml
+Sitemap: https://alessandrorlm.github.io/Portfolio/sitemap.xml

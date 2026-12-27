@@ -6,92 +6,193 @@
 
     <!-- Primary Meta Tags -->
     <title>
-      Alessandro López Medina — Ingeniero Civil en Informática — Portfolio
+      Alessandro López Medina — Ingeniero de Software | Backend, Arquitectura e
+      Infraestructura Cloud
     </title>
     <meta
-      name="title"
-      content="Alessandro López Medina — Ingeniero Civil en Informática — Portfolio"
-    />
-    <meta
       name="description"
-      content="Ingeniero Civil en Informática especializado en desarrollo web, aplicaciones y sistemas empresariales. Stack: Python, TypeScript, Django, React, Flutter."
+      content="Ingeniero de Software en Santiago, Chile (ES/EN). Sistemas backend, arquitectura, infraestructura GCP con Terraform, CI/CD y aplicaciones web y multiplataforma en Python, TypeScript, Go y Flutter."
     />
     <meta name="author" content="Alessandro López Medina" />
-    <meta
-      name="keywords"
-      content="portfolio, developer, software engineer, Python, TypeScript, Django, React, Flutter, PostgreSQL, full-stack, Chile"
+
+    <!-- Canonical & Bilingual Alternates -->
+    <link rel="canonical" href="https://alessandrorlm.github.io/Portfolio/" />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://alessandrorlm.github.io/Portfolio/"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://alessandrorlm.github.io/Portfolio/en/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://alessandrorlm.github.io/Portfolio/"
     />
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://alessandrolopez.dev/" />
-    <meta property="og:title" content="Alessandro López Medina — Portfolio" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta
+      property="og:url"
+      content="https://alessandrorlm.github.io/Portfolio/"
+    />
+    <meta
+      property="og:title"
+      content="Alessandro López Medina — Ingeniero de Software (Backend, Arquitectura e Infra Cloud)"
+    />
     <meta
       property="og:description"
-      content="Ingeniero Civil en Informática especializado en desarrollo web y aplicaciones modernas."
+      content="Sistemas backend, integraciones distribuidas, infraestructura GCP/Terraform, CI/CD y aplicaciones web y de escritorio. Disponible para roles SWE y staff augmentation."
     />
     <meta
       property="og:image"
-      content="https://alessandrolopez.dev/og-image.png"
+      content="https://alessandrorlm.github.io/Portfolio/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Alessandro López Medina — Ingeniero de Software: Backend, Arquitectura e Infraestructura Cloud"
     />
 
-    <!-- Twitter -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@AlessandroRLM" />
-    <meta name="twitter:title" content="Alessandro López Medina — Portfolio" />
+    <meta
+      name="twitter:title"
+      content="Alessandro López Medina — Ingeniero de Software"
+    />
     <meta
       name="twitter:description"
-      content="Ingeniero Civil en Informática especializado en desarrollo web y aplicaciones modernas."
+      content="Sistemas backend, arquitectura, infraestructura GCP/Terraform, CI/CD y apps web/multiplataforma (Python, TypeScript, Go, Flutter)."
     />
     <meta
       name="twitter:image"
-      content="https://alessandrolopez.dev/og-image.png"
+      content="https://alessandrorlm.github.io/Portfolio/og-image.png"
     />
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://alessandrolopez.dev/" />
-
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 
-    <!-- Preconnect for performance -->
+    <!-- Fonts (trimmed to rendered weights) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <!-- Fonts -->
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Inter+Tight:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter+Tight:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
 
-    <!-- JSON-LD Structured Data -->
+    <!-- JSON-LD Structured Data (SEO + AEO) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Alessandro López Medina",
-        "jobTitle": "Ingeniero Civil en Informática",
-        "url": "https://alessandrolopez.dev",
-        "email": "alessandro.lopez.medina1@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Chile",
-          "addressCountry": "CL"
-        },
-        "sameAs": [
-          "https://github.com/AlessandroRLM",
-          "https://www.linkedin.com/in/alessandro-l%C3%B3pez-medina-559393333/"
-        ],
-        "knowsAbout": [
-          "Python",
-          "TypeScript",
-          "Django",
-          "Django REST Framework",
-          "React",
-          "Flutter",
-          "PostgreSQL",
-          "Docker",
-          "AWS"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://alessandrorlm.github.io/Portfolio/#website",
+            "url": "https://alessandrorlm.github.io/Portfolio/",
+            "name": "Alessandro López Medina — Portfolio",
+            "inLanguage": ["es", "en"]
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://alessandrorlm.github.io/Portfolio/#profilepage",
+            "url": "https://alessandrorlm.github.io/Portfolio/",
+            "name": "Alessandro López Medina — Ingeniero de Software",
+            "inLanguage": "es",
+            "isPartOf": {
+              "@id": "https://alessandrorlm.github.io/Portfolio/#website"
+            },
+            "mainEntity": {
+              "@id": "https://alessandrorlm.github.io/Portfolio/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://alessandrorlm.github.io/Portfolio/#person",
+            "name": "Alessandro López Medina",
+            "jobTitle": "Ingeniero de Software — Backend, Arquitectura e Infraestructura Cloud",
+            "url": "https://alessandrorlm.github.io/Portfolio/",
+            "email": "mailto:alessandro.lopez.medina1@gmail.com",
+            "knowsLanguage": ["es", "en"],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Santiago",
+              "addressRegion": "Región Metropolitana",
+              "addressCountry": "CL"
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Ironside Fitness"
+            },
+            "sameAs": [
+              "https://github.com/AlessandroRLM",
+              "https://www.linkedin.com/in/alessandro-l%C3%B3pez-medina-559393333/"
+            ],
+            "knowsAbout": [
+              "Software Architecture",
+              "System Design",
+              "Python",
+              "TypeScript",
+              "Go",
+              "Flutter",
+              "Dart",
+              "Django",
+              "React",
+              "TanStack Start",
+              "PostgreSQL",
+              "Google Cloud Platform",
+              "Terraform",
+              "Cloudflare Workers",
+              "Docker",
+              "CI/CD",
+              "Distributed Integrations"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://alessandrorlm.github.io/Portfolio/#faq",
+            "inLanguage": "es",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué tipo de sistemas diseña y construye Alessandro López Medina?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Diseña y construye sistemas backend, integraciones distribuidas con patrones outbox y reintentos idempotentes, infraestructura cloud en GCP con Terraform y pipelines CI/CD, además de aplicaciones web (React/TanStack, Cloudflare Workers) y multiplataforma/escritorio en Flutter."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es su stack técnico principal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Python, TypeScript, Go y Dart/Flutter en lenguajes; Django/DRF, React, TanStack Start y Cloudflare Workers en backend y web; PostgreSQL en datos; y GCP (Cloud Run, Cloud Workflows), Terraform, Docker y GitHub Actions en infraestructura y entrega continua."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿En qué zona horaria e idiomas trabaja?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Trabaja desde Santiago, Chile (UTC-3 / UTC-4 según horario estacional, compatible con zonas horarias de Norteamérica y Latinoamérica) en español nativo e inglés profesional de trabajo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Para qué modalidades de contratación está disponible?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Está disponible para posiciones full-time de Ingeniería de Software y contratos de staff augmentation remoto o híbrido, enfocados en backend, arquitectura de sistemas, infraestructura cloud y desarrollo de producto."
+                }
+              }
+            ]
+          }
         ]
       }
     </script>
@@ -100,459 +201,562 @@
   </head>
 
   <body data-theme="light" data-grid="on">
-    <!-- Form message container -->
-    <div class="form-message" id="formMessage"></div>
+    <a href="#main-content" class="skip-link visually-hidden"
+      >Saltar al contenido principal</a
+    >
 
-    <!-- Navigation -->
-    <nav class="nav">
-      <div class="wrap nav-inner">
+    <!-- Accessible live region for form notifications -->
+    <div
+      class="form-message"
+      id="formMessage"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <!-- Header & Navigation -->
+    <header class="nav">
+      <nav class="wrap nav-inner" aria-label="Principal">
         <a href="#inicio" class="nav-logo"><span>A</span>lessandro LM.</a>
 
-        <button id="menuToggle" class="nav-toggle" data-i18n="nav.menu">
-          MENU
+        <button
+          id="menuToggle"
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="navContent"
+        >
+          MENÚ
         </button>
 
-        <div class="nav-content">
-          <div class="nav-sec">
-            <a href="#fortalezas" data-i18n="nav.fortalezas">01 Fortalezas</a>
-            <a href="#habilidades" data-i18n="nav.habilidades">02 Skills</a>
-            <a href="#softskills" data-i18n="nav.softskills">03 Soft Skills</a>
-            <a href="#valor" data-i18n="nav.valor">04 Valor</a>
-            <a href="#experiencia" data-i18n="nav.experiencia"
-              >05 Experiencia</a
-            >
-            <a href="#proyectos" data-i18n="nav.proyectos">06 Proyectos</a>
-            <a href="#contacto" data-i18n="nav.contacto">07 Contacto</a>
-          </div>
+        <div id="navContent" class="nav-content">
+          <ul class="nav-sec">
+            <li><a href="#enfoque">01 Enfoque</a></li>
+            <li><a href="#habilidades">02 Stack</a></li>
+            <li><a href="#principios">03 Principios</a></li>
+            <li><a href="#experiencia">04 Experiencia</a></li>
+            <li><a href="#proyectos">05 Proyectos</a></li>
+            <li><a href="#faq">06 FAQ</a></li>
+            <li><a href="#contacto">07 Contacto</a></li>
+          </ul>
           <div class="nav-ctrl">
-            <button id="languageToggle">ES</button>
-            <span class="sep">|</span>
-            <button id="themeToggle">CLARO</button>
+            <a
+              id="languageToggle"
+              class="nav-lang-link"
+              href="/Portfolio/en/"
+              hreflang="en"
+              lang="en"
+              aria-label="Switch portfolio language to English"
+              >EN</a
+            >
+            <span class="sep" aria-hidden="true">|</span>
+            <button id="themeToggle" type="button">CLARO</button>
           </div>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero wrap reveal" id="inicio">
-      <div class="hero-row1">
-        <div class="cell">
-          <span class="item-key" data-i18n="hero.rol.label">Rol</span>
-          <span class="item-val" data-i18n="hero.rol"
-            >Ingeniero Civil en Informática</span
-          >
-        </div>
-        <div class="cell">
-          <span class="item-key" data-i18n="hero.ubicacion.label"
-            >Ubicación</span
-          >
-          <span class="item-val" data-i18n="hero.ubicacion"
-            >Santiago, Chile</span
-          >
-        </div>
-      </div>
-
-      <h1 class="hero-big reveal">
-        <span class="thin"> Alessandro </span>
-        <div style="margin-top: 16px">López<span class="dot"></span>Medina</div>
-      </h1>
-
-      <div class="hero-meta reveal">
-        <div class="hero-lede" data-i18n="hero.lede">
-          Construyo productos digitales que resuelven problemas reales de
-          negocio. Me especializo en ERP, aplicaciones móviles y arquitecturas
-          escalables.
-        </div>
-      </div>
-    </section>
-
-    <!-- Strengths Section -->
-    <section class="wrap reveal" id="fortalezas">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="strengths.title">- Fortalezas</span>
-          <span class="big">01</span>
-        </div>
-        <h2 class="section-title" data-i18n="strengths.subtitle"
-          >Tres pilares.</h2
-        >
-      </div>
-
-      <div class="strengths-grid">
-        <div class="card-i reveal reveal-delay-1">
-          <span class="item-idx">01</span>
-          <h3 class="card-title" data-i18n="strength.analytical.title">
-            Pensamiento analítico
-          </h3>
-          <p class="card-desc" data-i18n="strength.analytical.description">
-            Descompongo problemas complejos en soluciones eficientes mediante
-            análisis estructurado.
-          </p>
-        </div>
-        <div class="card-i reveal reveal-delay-2">
-          <span class="item-idx">02</span>
-          <h3 class="card-title" data-i18n="strength.proactivity.title">
-            Proactividad
-          </h3>
-          <p class="card-desc" data-i18n="strength.proactivity.description">
-            Busco maneras de optimizar procesos antes de que los problemas se
-            presenten.
-          </p>
-        </div>
-        <div class="card-i card-active reveal reveal-delay-3">
-          <span class="item-idx">03</span>
-          <h3 class="card-title" data-i18n="strength.learning.title">
-            Aprendizaje continuo
-          </h3>
-          <p class="card-desc" data-i18n="strength.learning.description">
-            Me mantengo actualizado con las tecnologías del sector y exploro
-            nuevas herramientas.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Technical Skills Section -->
-    <section class="wrap reveal" id="habilidades">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="skills.title">- Skills</span>
-          <span class="big">02</span>
-        </div>
-        <h2 class="section-title" data-i18n="skills.subtitle"
-          >Herramientas con las que construyo.</h2
-        >
-      </div>
-
-      <div class="skills-list">
-        <!-- Row 1 -->
-        <div class="skill-row reveal reveal-delay-1">
-          <span class="skill-idx">01</span>
-          <span class="skill-key" data-i18n="skills.languages">Lenguajes</span>
-          <div class="skill-val">
-            <span>Python</span>
-            <span>TypeScript</span>
-            <span>Dart</span>
-            <span>JavaScript</span>
-            <span>Java</span>
+    <main id="main-content">
+      <!-- Hero Section (no opacity:0 reveal so LCP paints immediately) -->
+      <section class="hero wrap" id="inicio">
+        <div class="hero-row1">
+          <div class="cell">
+            <span class="item-key">Rol</span>
+            <span class="item-val">Ingeniero de Software</span>
+          </div>
+          <div class="cell">
+            <span class="item-key">Foco</span>
+            <span class="item-val">Backend · Arquitectura · Infra</span>
+          </div>
+          <div class="cell">
+            <span class="item-key">Ubicación</span>
+            <span class="item-val">Santiago, Chile (UTC-3)</span>
+          </div>
+          <div class="cell">
+            <span class="item-key">Idiomas</span>
+            <span class="item-val">Español · Inglés</span>
+          </div>
+          <div class="cell">
+            <span class="item-key">Disponibilidad</span>
+            <span class="item-val">SWE &amp; Staff Augmentation</span>
           </div>
         </div>
 
-        <!-- Row 2 -->
-        <div class="skill-row reveal reveal-delay-2">
-          <span class="skill-idx">02</span>
-          <span class="skill-key" data-i18n="skills.frameworks"
-            >Frameworks</span
+        <h1 class="hero-big">
+          <span class="thin">Alessandro</span>
+          <span class="hero-last"
+            >López<span class="dot" aria-hidden="true"></span>Medina</span
           >
-          <div class="skill-val">
-            <span>Django / DRF</span>
-            <span>Odoo</span>
-            <span>React + TanStack</span>
+        </h1>
+
+        <div class="hero-meta">
+          <p class="hero-lede">
+            Ingeniero de Software enfocado en
+            <span class="mark">sistemas backend</span>,
+            <span class="mark">arquitectura</span> e
+            <span class="mark">infraestructura cloud</span>. Diseño
+            integraciones resilientes, pipelines CI/CD reproducibles y
+            aplicaciones web y multiplataforma respaldadas por medición real.
+          </p>
+        </div>
+      </section>
+
+      <!-- 01 Core Engineering Focus -->
+      <section class="wrap reveal" id="enfoque">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Enfoque</span>
+            <span class="big">01</span>
+          </div>
+          <h2 class="section-title">Qué diseño y construyo.</h2>
+        </div>
+
+        <div class="strengths-grid">
+          <article class="card-i reveal reveal-delay-1">
+            <span class="item-idx">01</span>
+            <h3 class="card-title">Backend e Integraciones</h3>
+            <p class="card-desc">
+              APIs con máquinas de estado, sincronización incremental
+              diff-first, patrón outbox con backoff/dead-letter y
+              endurecimiento de seguridad en endpoints públicos.
+            </p>
+          </article>
+          <article class="card-i reveal reveal-delay-2">
+            <span class="item-idx">02</span>
+            <h3 class="card-title">Infraestructura y CI/CD</h3>
+            <p class="card-desc">
+              Aprovisionamiento multiambiente en GCP con Terraform, despliegues
+              blue/green atómicos, entornos de preview por PR y automatización
+              idempotente de operación.
+            </p>
+          </article>
+          <article class="card-i card-active reveal reveal-delay-3">
+            <span class="item-idx">03</span>
+            <h3 class="card-title">Apps Web y Multiplataforma</h3>
+            <p class="card-desc">
+              Frontends en TypeScript/React (TanStack Start sobre Cloudflare
+              Workers con arquitectura hexagonal) y aplicaciones AOT de
+              escritorio y móviles en Flutter/Dart.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 02 Technical Stack -->
+      <section class="wrap reveal" id="habilidades">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Stack técnico</span>
+            <span class="big">02</span>
+          </div>
+          <h2 class="section-title">Herramientas en producción.</h2>
+        </div>
+
+        <ul class="skills-list">
+          <li class="skill-row reveal reveal-delay-1">
+            <span class="skill-idx">01</span>
+            <span class="skill-key">Lenguajes</span>
+            <div class="skill-val">
+              <span>Python</span>
+              <span>TypeScript</span>
+              <span>Go</span>
+              <span>Dart</span>
+              <span>SQL</span>
+            </div>
+          </li>
+
+          <li class="skill-row reveal reveal-delay-2">
+            <span class="skill-idx">02</span>
+            <span class="skill-key">Backend y Web</span>
+            <div class="skill-val">
+              <span>Django / DRF</span>
+              <span>React + TanStack Start</span>
+              <span>Cloudflare Workers</span>
+              <span>PostgreSQL</span>
+              <span>Integraciones ERP (Odoo)</span>
+            </div>
+          </li>
+
+          <li class="skill-row reveal reveal-delay-3">
+            <span class="skill-idx">03</span>
+            <span class="skill-key">Multiplataforma</span>
+            <div class="skill-val">
+              <span>Flutter (Desktop &amp; Mobile)</span>
+              <span>Canales nativos GTK3 / C++</span>
+              <span>Compilación AOT</span>
+            </div>
+          </li>
+
+          <li class="skill-row reveal reveal-delay-4">
+            <span class="skill-idx">04</span>
+            <span class="skill-key">Cloud y Entrega</span>
+            <div class="skill-val">
+              <span>GCP (Cloud Run, Workflows)</span>
+              <span>Terraform</span>
+              <span>Docker</span>
+              <span>GitHub Actions</span>
+              <span>CI/CD &amp; Blue/Green</span>
+            </div>
+          </li>
+
+          <li class="skill-row reveal reveal-delay-4">
+            <span class="skill-idx">05</span>
+            <span class="skill-key">Arquitectura e Idiomas</span>
+            <div class="skill-val">
+              <span>ADRs (MADR)</span>
+              <span>Arquitectura Hexagonal</span>
+              <span>Español (Nativo)</span>
+              <span>Inglés (Profesional)</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 03 Engineering Principles -->
+      <section class="wrap reveal" id="principios">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Principios</span>
+            <span class="big">03</span>
+          </div>
+          <h2 class="section-title">Cómo tomo decisiones técnicas.</h2>
+        </div>
+
+        <div class="soft-rail">
+          <span>Medir antes de optimizar</span>
+          <span>ADRs sobre conocimiento tribal</span>
+          <span>Contratos e idempotencia</span>
+          <span>Pruebas contra comportamiento real</span>
+        </div>
+      </section>
+
+      <!-- 04 Experience -->
+      <section class="wrap reveal" id="experiencia">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Experiencia</span>
+            <span class="big">04</span>
+          </div>
+          <h2 class="section-title">Impacto en producción.</h2>
+        </div>
+
+        <article class="xp-row reveal">
+          <span class="xp-year">2025 — Presente</span>
+          <h3 class="xp-role">Software Engineer</h3>
+          <span class="xp-company">Ironside Fitness · Santiago, Chile</span>
+          <div class="xp-desc">
+            <p>
+              Ingeniería de sistemas backend, integraciones e-commerce
+              multipaís, infraestructura GCP y prácticas de arquitectura para
+              operaciones en Chile, Argentina, México y Perú.
+            </p>
+            <ul class="xp-highlights">
+              <li>
+                Rediseñé la sincronización multipaís de preventas hacia Shopify
+                con escritura diff-first por lotes GraphQL y outbox con
+                backoff/dead-letter, reduciendo la corrida típica de ~25 minutos
+                a 0,4–1,9 s (&gt;99,8 %).
+              </li>
+              <li>
+                Aprovisioné infraestructura multiambiente en GCP con Terraform,
+                Cloud Run y Cloud Workflows bajo despliegues blue/green atómicos
+                y previews por PR; bajé el tiempo de pre-push local de 696 s a
+                81 s.
+              </li>
+              <li>
+                Diseñé y entregué la aplicación de seguimiento de pedidos (API
+                con máquina de estados + frontend hexagonal en TanStack Start
+                sobre Cloudflare Workers firmado con HMAC), endurecí endpoints
+                públicos y establecí la práctica de ADRs del equipo (35
+                registros MADR).
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- 05 Selected Projects -->
+      <section class="wrap reveal" id="proyectos">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Proyectos</span>
+            <span class="big">05</span>
+          </div>
+          <h2 class="section-title">Casos técnicos seleccionados.</h2>
+        </div>
+
+        <article class="project-row reveal">
+          <span class="project-year">2026</span>
+          <h3 class="project-name">
+            <a
+              class="project-link"
+              href="https://github.com/AlessandroRLM/switchhosts-flutter"
+              target="_blank"
+              rel="noopener noreferrer"
+              >SwitchHosts Flutter <span class="arr" aria-hidden="true">↗</span></a
+            >
+          </h3>
+          <span class="project-meta">Open Source · Desktop AOT</span>
+          <p class="project-desc">
+            Port 1:1 de SwitchHosts v4.3.0 a Flutter Linux AOT verificado con un
+            oráculo diferencial de 68 casos y harness sobre binario real. Redujo
+            la memoria <code>Private_Dirty</code> en idle ~70 % frente a
+            Electron y Tauri 2 (57,0 MB vs 206,9 MB / 185,8 MB) y bajó la
+            búsqueda sobre 50.000 líneas de 798 ms a 46 ms (&gt;10 s a 90 ms en
+            peor caso) tras perfilar con <code>/proc</code> y Dart VM Service.
+          </p>
+          <div class="project-stack">
             <span>Flutter</span>
-            <span>Express.js</span>
+            <span>Dart AOT</span>
+            <span>GTK3 / C++</span>
+            <span>Linux Profiling</span>
+            <span>Differential Testing</span>
           </div>
-        </div>
+        </article>
 
-        <!-- Row 3 -->
-        <div class="skill-row reveal reveal-delay-3">
-          <span class="skill-idx">03</span>
-          <span class="skill-key" data-i18n="skills.databases"
-            >Bases de Datos</span
-          >
-          <div class="skill-val">
+        <article class="project-row reveal">
+          <span class="project-year">2025</span>
+          <h3 class="project-name">
+            <a
+              class="project-link"
+              href="https://github.com/AlessandroRLM/BazarMatias"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Sistema ERP — Bazar Matías
+              <span class="arr" aria-hidden="true">↗</span></a
+            >
+          </h3>
+          <span class="project-meta">Full-Stack · ERP</span>
+          <p class="project-desc">
+            Plataforma de gestión operativa con módulos de inventario, ventas,
+            proveedores y administración, arquitectura API REST y despliegue
+            contenedorizado.
+          </p>
+          <div class="project-stack">
+            <span>Django</span>
+            <span>DRF</span>
             <span>PostgreSQL</span>
-            <span>MongoDB</span>
-            <span>Supabase</span>
-          </div>
-        </div>
-
-        <!-- Row 4 -->
-        <div class="skill-row reveal reveal-delay-4">
-          <span class="skill-idx">04</span>
-          <span class="skill-key" data-i18n="skills.other">Otros</span>
-          <div class="skill-val">
+            <span>React</span>
+            <span>TypeScript</span>
             <span>Docker</span>
-            <span>Git</span>
+          </div>
+        </article>
+
+        <article class="project-row reveal">
+          <span class="project-year">2025</span>
+          <h3 class="project-name">
+            <a
+              class="project-link"
+              href="https://github.com/AlessandroRLM/infraestructura-y-servicios-cloud"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Infraestructura y Servicios Cloud
+              <span class="arr" aria-hidden="true">↗</span></a
+            >
+          </h3>
+          <span class="project-meta">Backend · Cloud</span>
+          <p class="project-desc">
+            Servicios en Go y patrones de infraestructura contenedorizada para
+            despliegue y operación de cargas distribuidas.
+          </p>
+          <div class="project-stack">
+            <span>Go</span>
+            <span>Docker</span>
+            <span>Cloud Services</span>
+            <span>CI/CD</span>
+          </div>
+        </article>
+
+        <article class="project-row reveal">
+          <span class="project-year">2025</span>
+          <h3 class="project-name">Wave — Plataforma musical</h3>
+          <span class="project-meta">Multiplataforma</span>
+          <p class="project-desc">
+            Cliente de streaming musical multiplataforma en Flutter con backend
+            propio en Django, persistencia en PostgreSQL y entrega de medios en
+            AWS S3.
+          </p>
+          <div class="project-stack">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>Django</span>
+            <span>PostgreSQL</span>
             <span>AWS S3</span>
           </div>
-        </div>
+        </article>
 
-        <!-- Row 5 -->
-        <div class="skill-row reveal reveal-delay-4">
-          <span class="skill-idx">05</span>
-          <span class="skill-key" data-i18n="skills.languages.label"
-            >Idiomas</span
-          >
-          <div class="skill-val">
-            <span data-i18n="skills.spanish">Español (Nativo)</span>
-            <span data-i18n="skills.english">Inglés (Avanzado)</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Soft Skills Section -->
-    <section class="wrap reveal" id="softskills">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="softskills.title">- Soft skills</span>
-          <span class="big">03</span>
-        </div>
-        <h2 class="section-title" data-i18n="softskills.subtitle"
-          >Cómo trabajo con equipos.</h2
-        >
-      </div>
-
-      <div class="soft-rail">
-        <span data-i18n="softskills.adaptability">Adaptabilidad</span>
-        <span data-i18n="softskills.empathy">Empatía</span>
-        <span data-i18n="softskills.teamwork">Trabajo en equipo</span>
-        <span data-i18n="softskills.communication">Comunicación efectiva</span>
-      </div>
-    </section>
-
-    <!-- Value Proposition Section -->
-    <section class="wrap reveal" id="valor">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="value.title">- Propuesta de valor</span>
-          <span class="big">04</span>
-        </div>
-        <h2 class="section-title" data-i18n="value.subtitle"
-          >Qué aporto al equipo.</h2
-        >
-      </div>
-
-      <div class="value-grid">
-        <div class="value-card reveal reveal-delay-1">
-          <span class="letter">A</span>
-          <span class="num">N° 01 / 3</span>
-          <h3 class="card-title" data-i18n="value.optimize">
-            Optimización de procesos
-          </h3>
-          <p class="card-desc" data-i18n="value.optimize.desc">
-            Sistemas ERP que automatizan operaciones y reducen fricción.
+        <article class="project-row reveal">
+          <span class="project-year">2024</span>
+          <h3 class="project-name">Registro Clínico Simulado</h3>
+          <span class="project-meta">EdTech · Backend</span>
+          <p class="project-desc">
+            Plataforma web de registro clínico electrónico simulado diseñada
+            para prácticas formativas de estudiantes de medicina.
           </p>
-        </div>
-        <div class="value-card card-active reveal reveal-delay-2">
-          <span class="letter">B</span>
-          <span class="num">N° 02 / 3</span>
-          <h3 class="card-title" data-i18n="value.digital">
-            Experiencias digitales
-          </h3>
-          <p class="card-desc" data-i18n="value.digital.desc">
-            Aplicaciones web y móviles con foco en usabilidad.
-          </p>
-        </div>
-        <div class="value-card reveal reveal-delay-3">
-          <span class="letter">C</span>
-          <span class="num">N° 03 / 3</span>
-          <h3 class="card-title" data-i18n="value.complex">
-            Problemas complejos
-          </h3>
-          <p class="card-desc" data-i18n="value.complex.desc">
-            Traducir requisitos ambiguos en soluciones técnicas concretas.
-          </p>
-        </div>
-      </div>
-    </section>
+          <div class="project-stack">
+            <span>Python</span>
+            <span>Django</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+          </div>
+        </article>
+      </section>
 
-    <!-- Experience Section -->
-    <section class="wrap reveal" id="experiencia">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="experience.title">- Experiencia</span>
-          <span class="big">05</span>
+      <!-- 06 FAQ (Native zero-JS exclusive accordion + AEO parity) -->
+      <section class="wrap reveal" id="faq" aria-labelledby="faq-heading">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Preguntas frecuentes</span>
+            <span class="big">06</span>
+          </div>
+          <h2 id="faq-heading" class="section-title">Contexto rápido.</h2>
         </div>
-        <h2 class="section-title" data-i18n="experience.subtitle"
-          >Dónde he trabajado.</h2
-        >
-      </div>
 
-      <div class="xp-row reveal">
-        <span class="xp-year"
-          >2025 — <span data-i18n="experience.present">Presente</span></span
-        >
-        <span class="xp-role" data-i18n="experience.ironside.role"
-          >Ingeniero de Software</span
-        >
-        <span class="xp-company">Ironside Fitness</span>
-        <p class="xp-desc" data-i18n="experience.ironside.desc">
-          Desarrollo de módulos personalizados para Odoo ERP
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>
+              ¿Qué tipo de sistemas diseñas y construyes habitualmente?
+            </summary>
+            <p>
+              Sistemas backend, integraciones distribuidas con outbox y
+              reintentos idempotentes, infraestructura en GCP con Terraform y
+              pipelines CI/CD, además de aplicaciones web (React/TanStack,
+              Cloudflare Workers) y multiplataforma/escritorio en Flutter.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>¿Cuál es tu stack técnico principal?</summary>
+            <p>
+              Python, TypeScript, Go y Dart/Flutter en lenguajes; Django/DRF,
+              React, TanStack Start y Cloudflare Workers en backend y web;
+              PostgreSQL en persistencia; y GCP (Cloud Run, Cloud Workflows),
+              Terraform, Docker y GitHub Actions en infraestructura y entrega.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>¿En qué zona horaria e idiomas trabajas?</summary>
+            <p>
+              Trabajo desde Santiago, Chile (UTC-3 / UTC-4 según horario
+              estacional, con solapamiento directo con Norteamérica y
+              Latinoamérica) en español nativo e inglés profesional de trabajo.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>¿Para qué modalidades estás disponible?</summary>
+            <p>
+              Roles full-time de Ingeniería de Software y contratos de staff
+              augmentation remoto o híbrido, aportando en arquitectura, backend,
+              infraestructura cloud y entrega end-to-end.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 07 Contact -->
+      <section class="wrap reveal" id="contacto">
+        <div class="section-head">
+          <div class="section-num">
+            <span>- Contacto</span>
+            <span class="big">07</span>
+          </div>
+          <h2 class="section-title">Conversemos.</h2>
+        </div>
+
+        <p class="contact-lede">
+          Si buscas un ingeniero de software para tu equipo o staff
+          augmentation, escríbeme directamente.
         </p>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="wrap reveal" id="proyectos">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="projects.title">- Proyectos</span>
-          <span class="big">06</span>
-        </div>
-        <h2 class="section-title" data-i18n="projects.subtitle"
-          >Proyectos seleccionados.</h2
+        <a href="mailto:alessandro.lopez.medina1@gmail.com" class="contact-mail"
+          >alessandro.lopez.medina1@gmail.com
+          <span aria-hidden="true">→</span></a
         >
-      </div>
 
-      <div class="project-row reveal">
-        <span class="project-year">2025</span>
-        <span class="project-name">
-          <span data-i18n="project.bazar.title"
-            >Sistema ERP — Bazar Matías
-          </span>
-        </span>
-        <p class="project-desc" data-i18n="project.bazar.description">
-          Sistema de gestión con módulos de inventario, ventas, proveedores y
-          administración.
-        </p>
-        <div class="project-stack">
-          <span>Django</span>
-          <span>DRF</span>
-          <span>PostgreSQL</span>
-          <span>React</span>
-          <span>TypeScript</span>
-          <span>Docker</span>
-        </div>
-      </div>
-
-      <div class="project-row reveal">
-        <span class="project-year">2025</span>
-        <span class="project-name">
-          <span data-i18n="project.wave.title">
-            Wave — Plataforma musical
-          </span>
-        </span>
-        <p class="project-desc" data-i18n="project.wave.description">
-          Streaming musical multiplataforma con backend propio.
-        </p>
-        <div class="project-stack">
-          <span>Flutter</span>
-          <span>Dart</span>
-          <span>Django</span>
-          <span>PostgreSQL</span>
-          <span>AWS S3</span>
-        </div>
-      </div>
-
-      <div class="project-row reveal">
-        <span class="project-year">2024</span>
-        <span class="project-name">
-          <span data-i18n="project.rceua.title">
-            Registro Clínico Simulado
-          </span>
-        </span>
-        <p class="project-desc" data-i18n="project.rceua.description">
-          Herramienta educativa para estudiantes de medicina.
-        </p>
-        <div class="project-stack">
-          <span>Python</span>
-          <span>Django</span>
-          <span>PostgreSQL</span>
-          <span>Docker</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="wrap reveal" id="contacto">
-      <div class="section-head">
-        <div class="section-num">
-          <span data-i18n="contact.title">- Contacto</span>
-          <span class="big">07</span>
-        </div>
-        <h2 class="section-title" data-i18n="contact.subtitle"
-          >Trabajemos juntos.</h2
-        >
-      </div>
-
-      <p class="contact-lede">
-        <span data-i18n="contact.lede"
-          >Cuéntame sobre tu proyecto o simplemente salúdame.</span
-        >
-      </p>
-      <a href="mailto:alessandro.lopez.medina1@gmail.com" class="contact-mail"
-        >alessandro.lopez.medina1@gmail.com →</a
-      >
-
-      <div class="contact-grid">
-        <div class="contact-links">
-          <a href="https://github.com/AlessandroRLM" target="_blank" rel="noopener noreferrer"
-            >GitHub <span class="arr">↗</span></a
-          >
-          <a
-            href="https://www.linkedin.com/in/alessandro-l%C3%B3pez-medina-559393333/"
-            target="_blank" rel="noopener noreferrer"
-            >LinkedIn <span class="arr">↗</span></a
-          >
-          <a href="mailto:alessandro.lopez.medina1@gmail.com"
-            >Email <span class="arr">↗</span></a
-          >
-        </div>
-
-        <form class="contact-form" id="contactForm">
-          <div class="contact-field">
-            <label for="name" data-i18n="form.name">Nombre</label>
-            <input
-              type="text"
-              id="name"
-              name="name"
-              placeholder="Juan Pérez"
-              data-i18n-placeholder="form.name.placeholder"
-              required
-            />
+        <div class="contact-grid">
+          <div class="contact-links">
+            <a
+              href="https://github.com/AlessandroRLM"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub <span class="arr" aria-hidden="true">↗</span></a
+            >
+            <a
+              href="https://www.linkedin.com/in/alessandro-l%C3%B3pez-medina-559393333/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn <span class="arr" aria-hidden="true">↗</span></a
+            >
+            <a href="mailto:alessandro.lopez.medina1@gmail.com"
+              >Email <span class="arr" aria-hidden="true">↗</span></a
+            >
+            <a href="/Portfolio/en/" hreflang="en" lang="en"
+              >English version <span class="arr" aria-hidden="true">→</span></a
+            >
           </div>
 
-          <div class="contact-field">
-            <label for="email" data-i18n="form.email">Email</label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="juan@empresa.com"
-              data-i18n-placeholder="form.email.placeholder"
-              required
-            />
-          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="contact-field">
+              <label for="name">Nombre</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
 
-          <div class="contact-field full">
-            <label for="message" data-i18n="form.message">Mensaje</label>
-            <textarea
-              id="message"
-              name="message"
-              rows="4"
-              placeholder="Tu mensaje aquí..."
-              data-i18n-placeholder="form.message.placeholder"
-              required
-            ></textarea>
-          </div>
+            <div class="contact-field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="nombre@empresa.com"
+                required
+              />
+            </div>
 
-          <button type="submit" class="contact-send" id="submitBtn">
-            <span data-i18n="form.submit">Enviar</span>
-            <span>→</span>
-          </button>
-        </form>
-      </div>
-    </section>
+            <div class="contact-field full">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Cuéntame sobre el rol, equipo o desafío técnico..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="contact-send" id="submitBtn">
+              <span>Enviar</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
 
     <!-- Footer -->
     <footer>
       <div class="wrap">
         <p class="footer-big">
-          <span data-i18n="footer.hablemos">Hablemos</span
-          ><span class="red">.</span>
+          Hablemos<span class="red" aria-hidden="true">.</span>
         </p>
         <div class="footer-row">
           <span>© 2026 Alessandro López Medina</span>
-          <span data-i18n="footer.rights">Todos los derechos reservados</span>
-          <span>Chile</span>
-          <span>v1.0</span>
+          <span>Todos los derechos reservados</span>
+          <span>Santiago, Chile</span>
+          <a href="/Portfolio/en/" hreflang="en" lang="en">English (EN)</a>
         </div>
       </div>
     </footer>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script type="module" src="src/main.ts"></script>
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

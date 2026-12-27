@@ -1,17 +1,17 @@
-<!--
-  OG Image Placeholder - alessandrolopez.dev
-  NOTE: This is a placeholder. Replace with designed image (1200x630px recommended).
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fafaf7"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#0a0a0a" stroke-width="3"/>
+  <line x1="48" y1="128" x2="1152" y2="128" stroke="#0a0a0a" stroke-width="1.5"/>
+  <line x1="48" y1="504" x2="1152" y2="504" stroke="#0a0a0a" stroke-width="1.5"/>
 
-  Recommended design should include:
-  - Name: "Alessandro López Medina"
-  - Title: "Ingeniero Civil en Informática"
-  - Background: use --bg color from tokens.css (#F4F2ED)
-  - Accent: use --accent color (#E10600)
--->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#F4F2ED"/>
-  <rect x="50" y="50" width="1100" height="530" fill="none" stroke="#111111" stroke-width="4"/>
-  <text x="600" y="280" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#111111" text-anchor="middle">Alessandro López Medina</text>
-  <text x="600" y="360" font-family="Inter, sans-serif" font-size="36" fill="#3a3a38" text-anchor="middle">Ingeniero Civil en Informática</text>
-  <text x="600" y="500" font-family="JetBrains Mono, monospace" font-size="24" fill="#E10600" text-anchor="middle">alessandrolopez.dev</text>
+  <text x="84" y="98" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" letter-spacing="3" fill="#0a0a0a">ALESSANDRO LM.</text>
+  <text x="1116" y="98" font-family="DejaVu Sans Mono, monospace" font-size="18" letter-spacing="2" fill="#6a6a66" text-anchor="end">SANTIAGO, CHILE · ES / EN</text>
+
+  <text x="84" y="255" font-family="DejaVu Sans, sans-serif" font-size="68" font-weight="700" fill="#0a0a0a">Alessandro López Medina</text>
+  <text x="84" y="325" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="400" fill="#2a2a28">Software Engineer — Backend Systems, Architecture &amp; Cloud Infra</text>
+
+  <text x="84" y="410" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#6a6a66">Python · TypeScript · Go · Flutter · PostgreSQL · GCP · Terraform · CI/CD</text>
+
+  <text x="84" y="552" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#0a0a0a">alessandrorlm.github.io/Portfolio/</text>
+  <text x="1116" y="552" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#6a6a66" text-anchor="end">SWE ROLES &amp; STAFF AUGMENTATION</text>
 </svg>
