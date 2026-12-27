@@ -1,6 +1,6 @@
 # Alessandro López Medina
 
-> Software Engineer based in Santiago, Chile (UTC-3), specializing in backend systems, software architecture, cloud infrastructure, CI/CD, and cross-platform web/desktop applications. Bilingual (Spanish native, English working proficiency). Open to full-time Software Engineering roles and nearshore/remote staff augmentation.
+> Software Engineer based in Santiago, Chile (UTC-3), specializing in backend systems, software architecture, cloud infrastructure, CI/CD, and cross-platform web/desktop applications. Bilingual (Spanish native, English working proficiency).
 
 ## Canonical URLs
 
