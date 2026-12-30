@@ -1,0 +1,125 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+
+const esUrl = "https://alessandrorlm.github.io/Portfolio/";
+const enUrl = "https://alessandrorlm.github.io/Portfolio/en/";
+const ogImage = "https://alessandrorlm.github.io/Portfolio/og-image.png?v=2";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${esUrl}#website`,
+      url: esUrl,
+      name: "Alessandro López Medina — Portfolio",
+      inLanguage: ["es", "en"],
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${content.canonicalUrl}#profilepage`,
+      url: content.canonicalUrl,
+      name: content.seo.title,
+      inLanguage: content.locale,
+      isPartOf: { "@id": `${esUrl}#website` },
+      mainEntity: { "@id": `${esUrl}#person` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${esUrl}#person`,
+      name: "Alessandro López Medina",
+      jobTitle: content.seo.jobTitle,
+      description: content.seo.description,
+      url: content.canonicalUrl,
+      email: "mailto:alessandro.lopez.medina1@gmail.com",
+      knowsLanguage: ["es", "en"],
+      knowsAbout: [
+        "Go",
+        "Connect-go",
+        "Protobuf",
+        "Google Cloud Platform",
+        "Terraform",
+        "Kubernetes",
+        "Kustomize",
+        "Backend Engineering",
+        "Software Architecture",
+        "Distributed Systems",
+        "CI/CD",
+        "API Security",
+        "Python",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis",
+        "GraphQL",
+        "Docker",
+        "Cloudflare Workers",
+      ],
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Santiago",
+        addressRegion: "Región Metropolitana",
+        addressCountry: "CL",
+      },
+      worksFor: {
+        "@type": "Organization",
+        name: "Ironside Fitness",
+      },
+      sameAs: [
+        "https://github.com/AlessandroRLM",
+        "https://www.linkedin.com/in/alessandro-lopez-medina",
+      ],
+    },
+  ],
+};
+---
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<script is:inline>
+  (function () {
+    var saved = localStorage.getItem("portfolio-theme");
+    if (saved === "light" || saved === "dark") {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+  })();
+</script>
+
+<title>{content.seo.title}</title>
+<meta name="description" content={content.seo.description} />
+<meta name="author" content="Alessandro López Medina" />
+
+<link rel="canonical" href={content.canonicalUrl} />
+<link rel="alternate" hreflang="es" href={esUrl} />
+<link rel="alternate" hreflang="en" href={enUrl} />
+<link rel="alternate" hreflang="x-default" href={esUrl} />
+
+<meta property="og:type" content="profile" />
+<meta property="og:locale" content={content.ogLocale} />
+<meta property="og:locale:alternate" content={content.ogLocaleAlternate} />
+<meta property="og:url" content={content.canonicalUrl} />
+<meta property="og:title" content={content.seo.ogTitle} />
+<meta property="og:description" content={content.seo.ogDescription} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={content.seo.ogImageAlt} />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@AlessandroRLM" />
+<meta name="twitter:title" content="Alessandro López Medina" />
+<meta name="twitter:description" content={content.seo.twitterDescription} />
+<meta name="twitter:image" content={ogImage} />
+
+<link rel="icon" type="image/svg+xml" href="/Portfolio/favicon.svg" />
+
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify(structuredData)}
+/>

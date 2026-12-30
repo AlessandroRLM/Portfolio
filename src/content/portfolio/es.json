@@ -1,0 +1,302 @@
+{
+  "locale": "es",
+  "ogLocale": "es_CL",
+  "ogLocaleAlternate": "en_US",
+  "canonicalUrl": "https://alessandrorlm.github.io/Portfolio/",
+  "alternateUrl": "https://alessandrorlm.github.io/Portfolio/en/",
+  "alternatePath": "/Portfolio/en/",
+  "alternateLangLabel": "EN",
+  "alternateLangName": "English",
+  "alternateLangAria": "Switch to English version",
+  "resumePath": "/Portfolio/Alessandro%20Lopez%20CV.pdf",
+  "resumeLabel": "CV",
+  "resumeDownloadLabel": "Descargar CV",
+  "seo": {
+    "title": "Alessandro López — Ingeniero Backend y Cloud (Go, GCP, Terraform)",
+    "description": "Ingeniero de Sistemas Backend y Cloud en Santiago, Chile (UTC-3, ES/EN). Go, Python, TypeScript, GCP, Terraform y Kubernetes. Remoto EE.UU./LatAm o híbrido Chile.",
+    "ogTitle": "Alessandro López — Ingeniero de Sistemas Backend y Cloud",
+    "ogDescription": "Fundamentos antes que frameworks. APIs backend resilientes, servicios en Go/Python e infraestructura cloud GCP/Terraform verificados en producción.",
+    "ogImageAlt": "Alessandro López Medina — Ingeniero de Sistemas Backend y Cloud (Go, Python, GCP, Terraform, Kubernetes)",
+    "twitterDescription": "Ingeniero de Sistemas Backend y Cloud. Go, Python, TypeScript, GCP, Terraform y Kubernetes. Disponible para roles full-time remotos EE.UU./LatAm y proyectos freelance.",
+    "jobTitle": "Ingeniero de Sistemas Backend y Cloud"
+  },
+  "a11y": {
+    "skipToContent": "Ir al contenido principal",
+    "primaryNav": "Navegación principal",
+    "openMenu": "Abrir menú de navegación",
+    "switchTheme": "Cambiar tema",
+    "vaultCanvasLabel": "Modelo 3D interactivo de una bóveda industrial que se abre al desplazarse para mostrar las capacidades de Go, backend, GCP, Terraform, Kubernetes y seguridad"
+  },
+  "nav": {
+    "brand": "Alessandro López",
+    "work": "Trabajo",
+    "focus": "Enfoque",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "themeDefaultLabel": "OSCURO",
+    "anchors": {
+      "top": "inicio",
+      "work": "trabajo",
+      "focus": "enfoque",
+      "experience": "experiencia",
+      "contact": "contacto"
+    }
+  },
+  "hero": {
+    "title": "Ingeniero de Sistemas Backend y Cloud.",
+    "subtitle": "Fundamentos antes que frameworks. Construyo APIs resilientes, integraciones distribuidas e infraestructura cloud en GCP con Terraform—partiendo de patrones probados y diseñando a medida solo donde lo estándar no alcanza.",
+    "primaryCta": "Compárteme un rol o proyecto",
+    "meta": [
+      "Go · Python · TypeScript · GCP · Terraform",
+      "Remoto EE.UU. / LatAm · Híbrido Santiago",
+      "Roles Full-time y Freelance"
+    ],
+    "inspectOpenLabel": "Inspeccionar interior",
+    "inspectCloseLabel": "Cerrar bóveda",
+    "inspectHint": "Desplaza o arrastra para inspeccionar"
+  },
+  "shards": [
+    {
+      "id": "go-python",
+      "label": "GO · PYTHON",
+      "detail": "Servicios backend modulares y APIs"
+    },
+    {
+      "id": "cloud-gcp",
+      "label": "CLOUD · GCP",
+      "detail": "GKE, Cloud Run y Cloud Workflows"
+    },
+    {
+      "id": "terraform",
+      "label": "TERRAFORM",
+      "detail": "IaC multi-entorno y despliegues blue/green"
+    },
+    {
+      "id": "kubernetes",
+      "label": "KUBERNETES",
+      "detail": "Kustomize, HPA y NetworkPolicy"
+    },
+    {
+      "id": "security",
+      "label": "SEGURIDAD",
+      "detail": "Endurecimiento auth y APIs firmadas"
+    }
+  ],
+  "flagship": {
+    "title": "Un problema real de producción, resuelto con fundamentos.",
+    "summary": "El mayor impacto rara vez viene de código exótico—viene de identificar un cuello de botella clásico y elegir el patrón correcto para las restricciones del negocio.",
+    "organization": "Ironside Fitness · Caso de Producción",
+    "scopeLabel": "Chile · Argentina · México",
+    "metricBefore": "~25 min",
+    "metricAfter": "0.4–1.9 s",
+    "metricNote": "Más de 99.8% de reducción de tiempo en sincronización e-commerce multi-país.",
+    "steps": [
+      {
+        "label": "El cuello de botella",
+        "heading": "Resincronizaciones completas y frágiles en tres países",
+        "body": "La sincronización de pre-órdenes entre tiendas y Odoo ERP reprocesaba el conjunto completo en cada corrida, tardando ~25 minutos y dejando el stock expuesto ante cualquier fallo transitorio de red o API."
+      },
+      {
+        "label": "Patrón y compromiso",
+        "heading": "Batching GraphQL por diferencias + outbox transaccional",
+        "body": "En lugar de introducir un broker complejo innecesario, calculé deltas exactos antes de enviar lotes acotados a GraphQL y enruté escrituras por un patrón outbox transaccional con backoff exponencial y dead-letter: simple de operar y seguro ante fallos."
+      },
+      {
+        "label": "Resultado verificado",
+        "heading": "Ejecuciones bajo 2 segundos con recuperación predecible",
+        "body": "Las corridas habituales bajaron de ~25 minutos a 0.4–1.9 segundos en producción para Chile, Argentina y México, convirtiendo un proceso frágil en una integración observable y reintentable."
+      }
+    ],
+    "stack": "Python · GraphQL · Outbox transaccional · Integración ERP",
+    "period": "2025–Presente"
+  },
+  "cloudShowcase": {
+    "title": "Dirección objetivo: Go, GCP, Terraform y Kubernetes.",
+    "summary": "Mi foco profesional principal son servicios backend en Go junto a infraestructura reproducible en GCP con Terraform. Este sistema multi-cloud muestra cómo diseño ambas capas.",
+    "statusLabel": "Arquitectura de Referencia Multi-Cloud · Código Abierto",
+    "repoUrl": "https://github.com/AlessandroRLM/infraestructura-y-servicios-cloud",
+    "repoLabel": "Revisar código en GitHub",
+    "layers": [
+      {
+        "name": "API modular en Go",
+        "tech": "Go · Connect-go · Protobuf (buf) · pgx · sqlc · Redis",
+        "detail": "Monolito modular organizado por dominio (auth, IAM, catálogo, matrículas, notas, auditoría) sirviendo gRPC, gRPC-Web y HTTP/JSON en un mismo puerto, con interfaces de repositorio del lado del consumidor, SQL tipado, golangci-lint y tests unitarios por capa."
+      },
+      {
+        "name": "IaC multi-cloud con Terraform",
+        "tech": "Terraform · GCP (GKE, VPC, KMS, IAM) · AWS S3 DR",
+        "detail": "Módulos Terraform aprovisionando red VPC, GKE, claves KMS, IAM, Artifact Registry, Cloud Monitoring y scripts automatizados de respaldo y restauración cross-cloud en AWS S3 para recuperación ante desastres."
+      },
+      {
+        "name": "Kubernetes y endurecimiento",
+        "tech": "Kustomize · HPA · NetworkPolicy · StatefulSet · GMP",
+        "detail": "Overlays por entorno (dev, test, prod) con PostgreSQL StatefulSet, Redis, Ingress con TLS, Horizontal Pod Autoscaling, ResourceQuotas, NetworkPolicies y recolección con Google Managed Prometheus."
+      }
+    ],
+    "disclosure": "Alcance transparente: sistema académico/de referencia multi-cloud—sin tráfico comercial inventado. Cada módulo Go, test, archivo Terraform y manifiesto Kustomize está público en GitHub para inspección."
+  },
+  "work": {
+    "title": "Más trabajo verificado y pruebas de ingeniería.",
+    "summary": "Pipelines cloud, seguridad en producción, perfilado empírico de rendimiento y operación full-stack.",
+    "items": [
+      {
+        "id": "gcp-terraform",
+        "layout": "lead",
+        "dotted": false,
+        "meta": "Ironside Fitness · Cloud y CI/CD",
+        "badge": "GCP · Terraform",
+        "statPrimary": "696s",
+        "statSeparator": "/",
+        "statSecondary": "81s",
+        "title": "Despliegues GCP sin caídas y validaciones 8× más rápidas",
+        "description": "Aprovisioné infraestructura multi-entorno en Google Cloud Platform (Cloud Run y Cloud Workflows) con Terraform, despliegues atómicos blue/green, entornos preview por PR y validación local por objetivos afectados.",
+        "footerLeft": "GCP · Terraform · Cloud Run · GitHub Actions",
+        "footerRight": "Producción"
+      },
+      {
+        "id": "architecture-adrs",
+        "layout": "adrs",
+        "dotted": true,
+        "meta": "Ironside Fitness · Seguridad y APIs",
+        "badge": "Producción",
+        "title": "Endurecimiento auth, API firmada en edge y 35 ADRs",
+        "description": "Corregí una vulnerabilidad de autenticación en producción con verificación en tiempo constante (hmac.compare_digest), lancé una plataforma firmada con HMAC en Cloudflare Workers bajo arquitectura hexagonal y máquina de estados, y establecí 35 registros MADR (ADRs).",
+        "footerLeft": "TypeScript · Cloudflare Workers · Seguridad API",
+        "footerRight": "Producción"
+      },
+      {
+        "id": "switchhosts-flutter",
+        "layout": "switchhosts",
+        "dotted": true,
+        "meta": "Perfilado de Sistemas · Experimento de Port",
+        "badge": "Código Abierto",
+        "statPrimary": "57.0 MB",
+        "statSeparator": "·",
+        "statSecondary": "46 ms",
+        "title": "70% menos memoria y búsqueda 17× más rápida",
+        "description": "Port experimental independiente en Linux AOT de SwitchHosts v4.3.0 (proyecto open-source original de oldj), validado con un oráculo diferencial de 68 casos. Redujo ~70% la memoria idle frente a Electron/Tauri (206.9 / 185.8 MB) y bajó búsquedas en 50.000 líneas de 798 ms a 46 ms.",
+        "footerLeft": "Dart AOT · Perfilado · Experimento de Rendimiento",
+        "repoUrl": "https://github.com/AlessandroRLM/switchhosts-flutter",
+        "repoLabel": "Repositorio"
+      },
+      {
+        "id": "bazar-matias",
+        "layout": "secondary",
+        "dotted": false,
+        "meta": "Bazar Matías · ERP a medida",
+        "badge": "Full-stack",
+        "title": "Plataforma operativa de inventario, ventas y proveedores",
+        "description": "ERP diseñado para operación comercial diaria: control transaccional de stock, proveedores, flujos de venta y reportes administrativos con Django/DRF, PostgreSQL, React, TypeScript y Docker.",
+        "footerLeft": "Django · PostgreSQL · React · Docker",
+        "repoUrl": "https://github.com/AlessandroRLM/BazarMatias",
+        "repoLabel": "Repositorio"
+      }
+    ]
+  },
+  "scope": {
+    "title": "Dónde aporto más valor y qué quiero construir.",
+    "summary": "Enfocado principalmente en roles full-time de ingeniería backend y cloud (Remoto EE.UU./LatAm o híbrido en Santiago), con disponibilidad selectiva para proyectos freelance.",
+    "tracks": [
+      {
+        "title": "Roles full-time de ingeniería (Prioridad)",
+        "description": "Busco equipos de backend, plataforma o infraestructura trabajando con Go, Python, TypeScript, GCP, Terraform o Kubernetes. Aporto criterio basado en fundamentos, pruebas orientadas a comportamiento y documentación técnica clara."
+      },
+      {
+        "title": "Proyectos freelance (Secundario)",
+        "description": "Disponible para alcances acotados en backend y cloud: APIs resilientes e integraciones con terceros, auditorías de seguridad y latencia, e infraestructura reproducible en GCP con Terraform y CI/CD blue/green."
+      }
+    ],
+    "stack": [
+      {
+        "category": "Carril técnico principal",
+        "items": "Go (Connect-go, sqlc, pgx), Google Cloud Platform (GKE, Cloud Run, Cloud Workflows), Terraform, Kubernetes (Kustomize), Docker, GitHub Actions"
+      },
+      {
+        "category": "Backend diario en producción",
+        "items": "Python (Django / DRF), TypeScript, PostgreSQL, Redis, GraphQL, APIs REST, Cloudflare Workers, Seguridad API (HMAC, RBAC)"
+      },
+      {
+        "category": "Contexto de soporte (no rol objetivo principal)",
+        "items": "Odoo ERP (destino de integraciones en producción), React / TanStack Start, Flutter / Dart AOT (experimentos de perfilado)"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experiencia en producción.",
+    "summary": "Más de 1 año con ownership técnico directo en sistemas backend de comercio electrónico, seguridad e infraestructura cloud en GCP.",
+    "entries": [
+      {
+        "role": "Ingeniero de Software — Backend y Cloud",
+        "organization": "Ironside Fitness",
+        "period": "2025–Presente",
+        "location": "Santiago, Chile (UTC-3)",
+        "highlights": [
+          {
+            "lead": "Backend e integraciones distribuidas:",
+            "body": "Refactoricé la sincronización de pre-órdenes entre Chile, Argentina y México con batching GraphQL y outbox transaccional con backoff y dead-letter, pasando de ~25 minutos a 0.4–1.9 segundos."
+          },
+          {
+            "lead": "Cloud GCP y CI/CD:",
+            "body": "Aprovisioné entornos con Terraform, Cloud Run y Cloud Workflows usando despliegues atómicos blue/green y previews por PR; reduje validaciones pre-push de 696 s a 81 s."
+          },
+          {
+            "lead": "Arquitectura y seguridad de APIs:",
+            "body": "Diseñé e implementé una plataforma de seguimiento firmada con HMAC (API con máquina de estados + TanStack Start en Cloudflare Workers con arquitectura hexagonal y CAPTCHA fail-closed)."
+          },
+          {
+            "lead": "Confiabilidad y estándares técnicos:",
+            "body": "Corregí una vulnerabilidad de autenticación en producción con hmac.compare_digest, detecté fallos de permisos multi-compañía y sobreventa antes de release y establecí 35 decisiones de arquitectura (ADRs)."
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Compárteme un rol o proyecto.",
+    "summary": "Remoto EE.UU. / LatAm · Híbrido en Santiago (UTC-3) · Respuesta en ES o EN en menos de 24h.",
+    "intro": "Si buscas un ingeniero backend, Go o de infraestructura cloud para tu equipo—o apoyo acotado en APIs, integraciones o GCP/Terraform—envíame el enlace del rol o el contexto técnico y te responderé directamente.",
+    "channels": [
+      {
+        "label": "Email",
+        "value": "alessandro.lopez.medina1@gmail.com",
+        "href": "mailto:alessandro.lopez.medina1@gmail.com",
+        "external": false
+      },
+      {
+        "label": "GitHub",
+        "value": "github.com/AlessandroRLM",
+        "href": "https://github.com/AlessandroRLM",
+        "external": true
+      },
+      {
+        "label": "LinkedIn",
+        "value": "/in/alessandro-lopez-medina",
+        "href": "https://www.linkedin.com/in/alessandro-lopez-medina",
+        "external": true
+      },
+      {
+        "label": "Currículum",
+        "value": "Alessandro Lopez CV.pdf",
+        "href": "/Portfolio/Alessandro%20Lopez%20CV.pdf",
+        "external": true
+      }
+    ],
+    "form": {
+      "nameLabel": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "nombre@empresa.com",
+      "companyLabel": "Empresa o equipo (opcional)",
+      "companyPlaceholder": "Nombre de la empresa",
+      "phoneLabel": "Teléfono (opcional)",
+      "phonePlaceholder": "+56 9 ...",
+      "messageLabel": "Detalles del rol o proyecto",
+      "messagePlaceholder": "Comparte el rol, stack, modalidad remota/híbrida o desafío técnico...",
+      "submitLabel": "Enviar mensaje"
+    }
+  },
+  "footer": {
+    "signature": "Alessandro López Medina · Ingeniero de Sistemas Backend y Cloud · Santiago, Chile (UTC-3)",
+    "resumeLabel": "CV (PDF)"
+  }
+}
