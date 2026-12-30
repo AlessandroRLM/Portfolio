@@ -25,3 +25,8 @@ dist-ssr
 *.sw?
 
 .env
+
+# Local AI agent skills (kept locally, not published)
+.agents/
+skills-lock.json
+
