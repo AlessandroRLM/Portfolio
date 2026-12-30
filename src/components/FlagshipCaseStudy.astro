@@ -1,0 +1,58 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { flagship, nav } = content;
+---
+
+<section
+  class="band"
+  id={nav.anchors.work}
+  aria-labelledby="flagship-heading"
+>
+  <div class="container">
+    <div class="band-head">
+      <h2 class="band-title" id="flagship-heading">{flagship.title}</h2>
+      <p class="band-summary">{flagship.summary}</p>
+    </div>
+
+    <article class="case-panel" data-reveal>
+      <div class="case-top">
+        <div class="case-meta-row">
+          <span class="tile-meta">{flagship.organization}</span>
+          <span class="tile-badge">{flagship.scopeLabel}</span>
+        </div>
+
+        <div class="case-metric-bar">
+          <p class="case-stat">
+            <span>{flagship.metricBefore}</span>
+            <span class="accent-sep" aria-hidden="true">→</span>
+            <span>{flagship.metricAfter}</span>
+          </p>
+          <p class="case-metric-note">{flagship.metricNote}</p>
+        </div>
+      </div>
+
+      <div class="case-stages">
+        {
+          flagship.steps.map((step) => (
+            <div class="case-stage">
+              <h3 class="case-stage-title">{step.label}</h3>
+              <p class="case-stage-lead">{step.heading}</p>
+              <p class="case-stage-body">{step.body}</p>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="tile-foot">
+        <span>{flagship.stack}</span>
+        <span>{flagship.period}</span>
+      </div>
+    </article>
+  </div>
+</section>

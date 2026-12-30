@@ -1,26 +1,80 @@
-:root {
-  --bg: #fafaf7;
-  --fg: #0a0a0a;
-  --fg-2: #2a2a28;
-  --fg-3: #6a6a66;
-  --fg-4: #a8a8a2;
-  --rule: #0a0a0a24;
-  --surface: #ffffff;
+/* Design tokens — Obsidian Engine (dark-first default, optional matte-stone light theme) */
 
-  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  --font-sans: "Inter Tight", system-ui, -apple-system, sans-serif;
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
 
-  --maxw: 1680px;
-  --gutter: 12px;
-  --pad-x: 16px;
+  --bg: #07080a;
+  --surface: #101216;
+  --surface-elevated: #161920;
+  --surface-contrast: #f2f3f5;
+  --fg: #f2f3f5;
+  --fg-2: #a4a9b4;
+  --fg-3: #838894;
+  --fg-on-contrast: #07080a;
+  --border: rgba(242, 243, 245, 0.1);
+  --border-strong: rgba(242, 243, 245, 0.24);
+  --accent: #d71921;
+  --accent-soft: rgba(215, 25, 33, 0.14);
+  --dot-pattern: rgba(242, 243, 245, 0.09);
+  --nav-bg: rgba(7, 8, 10, 0.82);
+
+  --status-success-bg: #11241a;
+  --status-success-fg: #9ce6b8;
+  --status-success-border: #24573b;
+  --status-error-bg: #291316;
+  --status-error-fg: #ffb3ba;
+  --status-error-border: #6e242c;
+
+  --font-sans: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Chivo Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --maxw: 1380px;
+  --pad-x: 20px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+  --dur-slow: 560ms;
 }
 
-[data-theme="dark"] {
-  --bg: #0a0a0a;
-  --fg: #fafaf7;
-  --fg-2: #c8c6c0;
-  --fg-3: #8a8884;
-  --fg-4: #55534e;
-  --rule: #fafaf71f;
-  --surface: #141413;
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f2f2f0;
+  --surface: #ffffff;
+  --surface-elevated: #fafaf8;
+  --surface-contrast: #111214;
+  --fg: #111214;
+  --fg-2: #4b4f58;
+  --fg-3: #5b606a;
+  --fg-on-contrast: #f7f7f5;
+  --border: rgba(17, 18, 20, 0.1);
+  --border-strong: rgba(17, 18, 20, 0.26);
+  --accent: #c81920;
+  --accent-soft: rgba(200, 25, 32, 0.1);
+  --dot-pattern: rgba(17, 18, 20, 0.11);
+  --nav-bg: rgba(242, 242, 240, 0.86);
+
+  --status-success-bg: #e7f6ed;
+  --status-success-fg: #12492a;
+  --status-success-border: #8fd1aa;
+  --status-error-bg: #fdecec;
+  --status-error-fg: #7a141c;
+  --status-error-border: #e59ca2;
+}
+
+@media (min-width: 720px) {
+  :root {
+    --pad-x: 36px;
+  }
+}
+
+@media (min-width: 1080px) {
+  :root {
+    --pad-x: 56px;
+  }
 }

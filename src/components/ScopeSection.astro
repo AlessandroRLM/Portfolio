@@ -1,0 +1,41 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { scope, nav } = content;
+---
+
+<section class="band" id={nav.anchors.focus} aria-labelledby="scope-heading">
+  <div class="container">
+    <div class="band-head">
+      <h2 class="band-title" id="scope-heading">{scope.title}</h2>
+      <p class="band-summary">{scope.summary}</p>
+    </div>
+
+    <div class="scope-grid">
+      {
+        scope.tracks.map((track) => (
+          <article class="scope-card" data-reveal>
+            <h3>{track.title}</h3>
+            <p>{track.description}</p>
+          </article>
+        ))
+      }
+    </div>
+
+    <div class="stack-list" data-reveal>
+      {
+        scope.stack.map((row) => (
+          <div class="stack-row">
+            <span class="stack-key">{row.category}</span>
+            <span class="stack-val">{row.items}</span>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

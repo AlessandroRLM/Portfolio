@@ -1,0 +1,38 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const altLocale = content.locale === "es" ? "en" : "es";
+---
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>{content.footer.signature}</span>
+    <div class="footer-links">
+      <a href={content.alternatePath} hreflang={altLocale} lang={altLocale}>
+        {content.alternateLangName}
+      </a>
+      <a href={content.resumePath} target="_blank" rel="noopener noreferrer">
+        {content.footer.resumeLabel}
+      </a>
+      <a
+        href="https://github.com/AlessandroRLM"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+      </a>
+      <a
+        href="https://www.linkedin.com/in/alessandro-lopez-medina"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</footer>

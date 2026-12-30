@@ -1,0 +1,8 @@
+---
+import PortfolioLayout from "../layouts/PortfolioLayout.astro";
+import { portfolioRepository } from "../repositories/portfolioRepository";
+
+const content = await portfolioRepository.getByLocale("es");
+---
+
+<PortfolioLayout content={content} />

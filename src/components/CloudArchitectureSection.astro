@@ -1,0 +1,49 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+import Icon from "./Icon.astro";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { cloudShowcase } = content;
+---
+
+<section class="band" aria-labelledby="cloud-arch-heading">
+  <div class="container">
+    <div class="band-head">
+      <h2 class="band-title" id="cloud-arch-heading">{cloudShowcase.title}</h2>
+      <p class="band-summary">{cloudShowcase.summary}</p>
+    </div>
+
+    <article class="arch-panel" data-reveal>
+      <div class="tile-head">
+        <span class="tile-meta">{cloudShowcase.statusLabel}</span>
+        <a
+          class="tile-link"
+          href={cloudShowcase.repoUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>{cloudShowcase.repoLabel}</span>
+          <Icon name="arrow-up-right" />
+        </a>
+      </div>
+
+      <div class="arch-layers">
+        {
+          cloudShowcase.layers.map((layer) => (
+            <div class="arch-layer">
+              <h3 class="arch-layer-title">{layer.name}</h3>
+              <p class="arch-layer-tech">{layer.tech}</p>
+              <p class="arch-layer-body">{layer.detail}</p>
+            </div>
+          ))
+        }
+      </div>
+
+      <p class="arch-disclosure">{cloudShowcase.disclosure}</p>
+    </article>
+  </div>
+</section>

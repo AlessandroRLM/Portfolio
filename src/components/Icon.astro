@@ -1,0 +1,74 @@
+---
+interface Props {
+  readonly name: "arrow-right" | "arrow-up-right" | "menu" | "cube";
+  readonly class?: string;
+}
+
+const { name, class: className = "btn-icon" } = Astro.props;
+---
+
+{
+  name === "arrow-right" && (
+    <svg
+      class={className}
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      aria-hidden="true"
+    >
+      <path
+        d="M3 8h10M9 4l4 4-4 4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  )
+}
+
+{
+  name === "arrow-up-right" && (
+    <svg
+      class={className}
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      aria-hidden="true"
+    >
+      <path
+        d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  )
+}
+
+{
+  name === "menu" && (
+    <span class="nav-menu-icon" aria-hidden="true">
+      <span class="menu-bar menu-bar--top"></span>
+      <span class="menu-bar menu-bar--bottom"></span>
+    </span>
+  )
+}
+
+{
+  name === "cube" && (
+    <svg
+      class={className}
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.4"
+      aria-hidden="true"
+    >
+      <path
+        d="M8 1.75L13.5 4.75v6.5L8 14.25l-5.5-3v-6.5L8 1.75z"
+        stroke-linejoin="round"
+      />
+      <path d="M8 8v6.25M8 8l5.5-3.25M8 8L2.5 4.75" stroke-linejoin="round" />
+    </svg>
+  )
+}

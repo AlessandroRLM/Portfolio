@@ -1,0 +1,112 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+import Icon from "./Icon.astro";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { contact, nav } = content;
+const { form } = contact;
+---
+
+<section class="band" id={nav.anchors.contact} aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="band-head">
+      <h2 class="band-title" id="contact-heading">{contact.title}</h2>
+      <p class="band-summary">{contact.summary}</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-aside" data-reveal>
+        <p class="contact-copy">{contact.intro}</p>
+
+        <div class="contact-channels">
+          {
+            contact.channels.map((channel) => (
+              <a
+                class="channel-link"
+                href={channel.href}
+                target={channel.external ? "_blank" : undefined}
+                rel={channel.external ? "noopener noreferrer" : undefined}
+              >
+                <span>{channel.label}</span>
+                <span>{channel.value}</span>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate data-reveal>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">{form.nameLabel}</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              autocomplete="name"
+              placeholder={form.namePlaceholder}
+            />
+          </div>
+          <div class="field">
+            <label for="email">{form.emailLabel}</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+              placeholder={form.emailPlaceholder}
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="company">{form.companyLabel}</label>
+            <input
+              type="text"
+              id="company"
+              name="company"
+              autocomplete="organization"
+              placeholder={form.companyPlaceholder}
+            />
+          </div>
+          <div class="field">
+            <label for="phone">{form.phoneLabel}</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              autocomplete="tel"
+              placeholder={form.phonePlaceholder}
+            />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">{form.messageLabel}</label>
+          <textarea
+            id="message"
+            name="message"
+            required
+            placeholder={form.messagePlaceholder}></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="btn-primary form-submit"
+          id="submitBtn"
+        >
+          <span class="signal-dot" aria-hidden="true"></span>
+          <span data-i18n="form.submit">{form.submitLabel}</span>
+          <Icon name="arrow-right" />
+        </button>
+      </form>
+    </div>
+  </div>
+</section>

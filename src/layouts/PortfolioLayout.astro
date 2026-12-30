@@ -1,0 +1,57 @@
+---
+import "../styles/styles.css";
+import type { PortfolioContent } from "../domain/portfolio";
+import BaseHead from "../components/BaseHead.astro";
+import Navbar from "../components/Navbar.astro";
+import HeroVault from "../components/HeroVault.astro";
+import FlagshipCaseStudy from "../components/FlagshipCaseStudy.astro";
+import CloudArchitectureSection from "../components/CloudArchitectureSection.astro";
+import WorkBento from "../components/WorkBento.astro";
+import ScopeSection from "../components/ScopeSection.astro";
+import ExperienceSection from "../components/ExperienceSection.astro";
+import ContactSection from "../components/ContactSection.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+---
+
+<!doctype html>
+<html lang={content.locale} data-theme="dark">
+  <head>
+    <BaseHead content={content} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{content.a11y.skipToContent}</a>
+
+    <div
+      id="formMessage"
+      class="form-message"
+      role="status"
+      aria-live="polite"
+    >
+    </div>
+
+    <Navbar content={content} />
+
+    <main id="main-content">
+      <HeroVault content={content} />
+      <FlagshipCaseStudy content={content} />
+      <CloudArchitectureSection content={content} />
+      <WorkBento content={content} />
+      <ScopeSection content={content} />
+      <ExperienceSection content={content} />
+      <ContactSection content={content} />
+    </main>
+
+    <Footer content={content} />
+
+    <script>
+      import { bootstrapPortfolioClient } from "../lib/bootstrap";
+      bootstrapPortfolioClient();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+/* Progressive scroll choreography & restrained pulse (zero hidden content without JS) */
+
+.signal-dot--live {
+  box-shadow: 0 0 0 0 rgba(215, 25, 33, 0.55);
+  animation: signal-pulse 3s ease-out infinite;
+}
+
+@keyframes signal-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(215, 25, 33, 0.55);
+  }
+  65% {
+    box-shadow: 0 0 0 7px rgba(215, 25, 33, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(215, 25, 33, 0);
+  }
+}
+
+/* Progressive reveal: elements stay 100% visible if JS is disabled */
+.js-motion [data-reveal] {
+  opacity: 0;
+  transform: translateY(22px) scale(0.99);
+  transition: opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+}
+
+.js-motion [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .signal-dot--live,
+  .spinner {
+    animation: none;
+  }
+
+  .vault-circuit-callout,
+  .menu-bar,
+  .nav-drawer,
+  .nav-drawer .nav-links a,
+  .nav-drawer .nav-controls {
+    transition: none;
+  }
+
+  .hero {
+    min-height: calc(100dvh - 65px);
+  }
+
+  .hero-sticky {
+    position: relative;
+    top: 0;
+  }
+
+  .js-motion [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

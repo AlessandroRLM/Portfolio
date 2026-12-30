@@ -1,0 +1,83 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+import Icon from "./Icon.astro";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { hero, shards, nav, a11y } = content;
+---
+
+<section class="hero" id={nav.anchors.top} aria-labelledby="hero-heading">
+  <div class="hero-sticky">
+    <div class="container">
+      <div class="hero-grid">
+      <div class="vault-column">
+        <div
+          class="vault-stage"
+          id="vaultStage"
+          role="img"
+          aria-label={a11y.vaultCanvasLabel}
+        >
+          <div class="vault-fallback" aria-hidden="true">
+            <div class="vault-fallback-core">
+              <span class="signal-dot signal-dot--live"></span>
+            </div>
+            <ul class="vault-fallback-shards">
+              {shards.map((shard) => <li>{shard.label}</li>)}
+            </ul>
+          </div>
+        </div>
+
+        <div class="vault-toolbar">
+          <button
+            type="button"
+            class="vault-inspect-btn"
+            id="vaultInspectBtn"
+            aria-pressed="false"
+            data-open-label={hero.inspectOpenLabel}
+            data-close-label={hero.inspectCloseLabel}
+          >
+            <Icon name="cube" />
+            <span data-inspect-label>{hero.inspectOpenLabel}</span>
+          </button>
+          <span class="vault-hint">{hero.inspectHint}</span>
+        </div>
+
+        <script
+          id="vaultShardsData"
+          type="application/json"
+          set:html={JSON.stringify(shards)}
+        />
+      </div>
+
+      <div class="hero-copy">
+        <h1 class="hero-title" id="hero-heading">{hero.title}</h1>
+        <p class="hero-sub">{hero.subtitle}</p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href={`#${nav.anchors.contact}`}>
+            <span class="signal-dot" aria-hidden="true"></span>
+            <span>{hero.primaryCta}</span>
+            <Icon name="arrow-right" />
+          </a>
+          <a
+            class="btn-secondary"
+            href={content.resumePath}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>{content.resumeDownloadLabel}</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          {hero.meta.map((item) => <span>{item}</span>)}
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>

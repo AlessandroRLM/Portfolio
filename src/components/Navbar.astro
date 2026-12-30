@@ -1,0 +1,69 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+import Icon from "./Icon.astro";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { nav, a11y } = content;
+const altLocale = content.locale === "es" ? "en" : "es";
+---
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="nav-brand" href={`#${nav.anchors.top}`}>
+      <span class="signal-dot signal-dot--live" aria-hidden="true"></span>
+      <span>{nav.brand}</span>
+    </a>
+
+    <div class="nav-drawer" id="navContent">
+      <nav class="nav-links" aria-label={a11y.primaryNav}>
+        <a href={`#${nav.anchors.work}`}>{nav.work}</a>
+        <a href={`#${nav.anchors.focus}`}>{nav.focus}</a>
+        <a href={`#${nav.anchors.experience}`}>{nav.experience}</a>
+        <a href={`#${nav.anchors.contact}`}>{nav.contact}</a>
+      </nav>
+
+      <div class="nav-controls">
+        <a
+          class="nav-ctrl-btn"
+          href={content.alternatePath}
+          hreflang={altLocale}
+          lang={altLocale}
+          aria-label={content.alternateLangAria}
+        >
+          {content.alternateLangLabel}
+        </a>
+        <button
+          type="button"
+          class="nav-ctrl-btn"
+          id="themeToggle"
+          aria-label={a11y.switchTheme}
+        >
+          {nav.themeDefaultLabel}
+        </button>
+        <a
+          class="nav-ctrl-btn"
+          href={content.resumePath}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {content.resumeLabel}
+        </a>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="nav-menu-btn"
+      id="menuToggle"
+      aria-expanded="false"
+      aria-controls="navContent"
+      aria-label={a11y.openMenu}
+    >
+      <Icon name="menu" />
+    </button>
+  </div>
+</header>

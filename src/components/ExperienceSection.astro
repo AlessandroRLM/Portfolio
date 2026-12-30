@@ -1,0 +1,40 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { experience, nav } = content;
+---
+
+<section class="band" id={nav.anchors.experience} aria-labelledby="xp-heading">
+  <div class="container">
+    <div class="band-head">
+      <h2 class="band-title" id="xp-heading">{experience.title}</h2>
+      <p class="band-summary">{experience.summary}</p>
+    </div>
+
+    {
+      experience.entries.map((entry) => (
+        <article class="xp-block" data-reveal>
+          <div class="xp-header">
+            <h3 class="xp-role">{entry.role}</h3>
+            <p class="xp-org">
+              {entry.organization} · {entry.period}
+            </p>
+            <p class="xp-org">{entry.location}</p>
+          </div>
+          <ul class="xp-points">
+            {entry.highlights.map((item) => (
+              <li>
+                <strong>{item.lead}</strong> {item.body}
+              </li>
+            ))}
+          </ul>
+        </article>
+      ))
+    }
+  </div>
+</section>

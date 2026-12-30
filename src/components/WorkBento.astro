@@ -1,0 +1,71 @@
+---
+import type { PortfolioContent } from "../domain/portfolio";
+import Icon from "./Icon.astro";
+
+interface Props {
+  readonly content: PortfolioContent;
+}
+
+const { content } = Astro.props;
+const { work } = content;
+---
+
+<section class="band" aria-labelledby="work-heading">
+  <div class="container">
+    <div class="band-head">
+      <h2 class="band-title" id="work-heading">{work.title}</h2>
+      <p class="band-summary">{work.summary}</p>
+    </div>
+
+    <div class="bento-grid">
+      {
+        work.items.map((item) => (
+          <article
+            class:list={[
+              "tile",
+              `tile--${item.layout}`,
+              item.dotted && "tile--dotted",
+            ]}
+            data-reveal
+          >
+            <div class="tile-head">
+              <span class="tile-meta">{item.meta}</span>
+              <span class="tile-badge">{item.badge}</span>
+            </div>
+
+            <div>
+              {item.statPrimary && (
+                <p class="tile-stat">
+                  {item.statPrimary}
+                  {item.statSeparator && (
+                    <span class="accent-sep">{item.statSeparator}</span>
+                  )}
+                  {item.statSecondary}
+                </p>
+              )}
+              <h3 class="tile-title">{item.title}</h3>
+              <p class="tile-desc">{item.description}</p>
+            </div>
+
+            <div class="tile-foot">
+              <span>{item.footerLeft}</span>
+              {item.repoUrl ? (
+                <a
+                  class="tile-link"
+                  href={item.repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>{item.repoLabel ?? "GitHub"}</span>
+                  <Icon name="arrow-up-right" />
+                </a>
+              ) : (
+                item.footerRight && <span>{item.footerRight}</span>
+              )}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
