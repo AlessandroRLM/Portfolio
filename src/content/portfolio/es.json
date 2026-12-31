@@ -12,12 +12,12 @@
   "resumeLabel": "CV",
   "resumeDownloadLabel": "Descargar CV",
   "seo": {
-    "title": "Alessandro López — Ingeniero Backend y Cloud (Go, GCP, Terraform)",
-    "description": "Ingeniero de Sistemas Backend y Cloud en Santiago, Chile (UTC-3, ES/EN). Go, Python, TypeScript, GCP, Terraform y Kubernetes. Remoto EE.UU./LatAm o híbrido Chile.",
-    "ogTitle": "Alessandro López — Ingeniero de Sistemas Backend y Cloud",
-    "ogDescription": "Fundamentos antes que frameworks. APIs backend resilientes, servicios en Go/Python e infraestructura cloud GCP/Terraform verificados en producción.",
-    "ogImageAlt": "Alessandro López Medina — Ingeniero de Sistemas Backend y Cloud (Go, Python, GCP, Terraform, Kubernetes)",
-    "twitterDescription": "Ingeniero de Sistemas Backend y Cloud. Go, Python, TypeScript, GCP, Terraform y Kubernetes. Disponible para roles full-time remotos EE.UU./LatAm y proyectos freelance.",
+    "title": "Alessandro López | Ingeniero Backend y Cloud (Go, GCP, Terraform)",
+    "description": "Ingeniero backend y cloud en Santiago, Chile (UTC-3, ES/EN). Go, Python, TypeScript, GCP, Terraform y Kubernetes. Remoto EE.UU./LatAm o híbrido en Chile.",
+    "ogTitle": "Alessandro López | Ingeniero de Sistemas Backend y Cloud",
+    "ogDescription": "Fundamentos antes que frameworks. APIs tolerantes a fallos, servicios en Go y Python e infraestructura cloud en GCP con Terraform verificados en producción.",
+    "ogImageAlt": "Alessandro López Medina, Ingeniero de Sistemas Backend y Cloud (Go, Python, GCP, Terraform, Kubernetes)",
+    "twitterDescription": "Ingeniero backend y cloud. Go, Python, TypeScript, GCP, Terraform y Kubernetes. Disponible para roles full-time remotos EE.UU./LatAm y proyectos freelance.",
     "jobTitle": "Ingeniero de Sistemas Backend y Cloud"
   },
   "a11y": {
@@ -25,7 +25,7 @@
     "primaryNav": "Navegación principal",
     "openMenu": "Abrir menú de navegación",
     "switchTheme": "Cambiar tema",
-    "vaultCanvasLabel": "Modelo 3D interactivo de una bóveda industrial que se abre al desplazarse para mostrar las capacidades de Go, backend, GCP, Terraform, Kubernetes y seguridad"
+    "vaultCanvasLabel": "Modelo 3D interactivo de una bóveda industrial que se abre al desplazarse para mostrar trabajo en Go, backend, GCP, Terraform, Kubernetes y seguridad"
   },
   "nav": {
     "brand": "Alessandro López",
@@ -44,7 +44,7 @@
   },
   "hero": {
     "title": "Ingeniero de Sistemas Backend y Cloud.",
-    "subtitle": "Fundamentos antes que frameworks. Construyo APIs resilientes, integraciones distribuidas e infraestructura cloud en GCP con Terraform—partiendo de patrones probados y diseñando a medida solo donde lo estándar no alcanza.",
+    "subtitle": "Fundamentos antes que frameworks. Construyo APIs tolerantes a fallos, integraciones distribuidas e infraestructura en GCP con Terraform. Parto de patrones probados y diseño arquitectura a medida solo cuando las soluciones estándar no alcanzan.",
     "primaryCta": "Compárteme un rol o proyecto",
     "meta": [
       "Go · Python · TypeScript · GCP · Terraform",
@@ -83,36 +83,36 @@
     }
   ],
   "flagship": {
-    "title": "Un problema real de producción, resuelto con fundamentos.",
-    "summary": "El mayor impacto rara vez viene de código exótico—viene de identificar un cuello de botella clásico y elegir el patrón correcto para las restricciones del negocio.",
+    "title": "Un cuello de botella real en producción, resuelto con fundamentos.",
+    "summary": "Las mejoras de mayor impacto vienen de identificar un cuello de botella clásico y elegir el patrón adecuado para las restricciones del negocio.",
     "organization": "Ironside Fitness · Caso de Producción",
     "scopeLabel": "Chile · Argentina · México",
     "metricBefore": "~25 min",
     "metricAfter": "0.4–1.9 s",
-    "metricNote": "Más de 99.8% de reducción de tiempo en sincronización e-commerce multi-país.",
+    "metricNote": "Más de 99,8 % de reducción de tiempo en la sincronización de preventas multi-país.",
     "steps": [
       {
         "label": "El cuello de botella",
         "heading": "Resincronizaciones completas y frágiles en tres países",
-        "body": "La sincronización de pre-órdenes entre tiendas y Odoo ERP reprocesaba el conjunto completo en cada corrida, tardando ~25 minutos y dejando el stock expuesto ante cualquier fallo transitorio de red o API."
+        "body": "La sincronización de preventas entre Shopify y Odoo ERP reprocesaba todas las variantes cada 30 minutos, generando unas 1.400 llamadas REST por ciclo. Cada ejecución tardaba cerca de 25 minutos y fallaba ante cualquier error transitorio de red o API."
       },
       {
-        "label": "Patrón y compromiso",
-        "heading": "Batching GraphQL por diferencias + outbox transaccional",
-        "body": "En lugar de introducir un broker complejo innecesario, calculé deltas exactos antes de enviar lotes acotados a GraphQL y enruté escrituras por un patrón outbox transaccional con backoff exponencial y dead-letter: simple de operar y seguro ante fallos."
+        "label": "Patrón y criterio",
+        "heading": "Batching GraphQL por diferencias y outbox transaccional",
+        "body": "Calculé deltas exactos por variante y compañía antes de enviar lotes acotados a GraphQL. Las escrituras pasan por un outbox transaccional con backoff exponencial y dead-letter, lo que permite reintentar fallos de forma segura sin operar un broker separado."
       },
       {
         "label": "Resultado verificado",
         "heading": "Ejecuciones bajo 2 segundos con recuperación predecible",
-        "body": "Las corridas habituales bajaron de ~25 minutos (~1.400 llamadas REST redundantes por ciclo) a 0.4–1.9 segundos en Chile, Argentina y México, corrigiendo 8 defectos con 135 pruebas en verde y logrando una integración reintentable y observable."
+        "body": "Las corridas habituales bajaron de cerca de 25 minutos a 1,5 s en Chile, 1,9 s en Argentina y 0,4 s en México. El refactor corrigió además 8 bugs de cálculo y sincronización respaldados por 135 pruebas en verde."
       }
     ],
     "stack": "Python · GraphQL · Outbox transaccional · Integración ERP",
-    "period": "2025–Presente"
+    "period": "2025-Presente"
   },
   "cloudShowcase": {
-    "title": "Dirección objetivo: Go, GCP, Terraform y Kubernetes.",
-    "summary": "Mi foco profesional principal son servicios backend en Go junto a infraestructura reproducible en GCP con Terraform. Este sistema multi-cloud muestra cómo diseño ambas capas.",
+    "title": "Enfoque principal: Go, GCP, Terraform y Kubernetes.",
+    "summary": "Mi dirección profesional principal son los servicios backend en Go junto a infraestructura reproducible en GCP con Terraform. Este repositorio de referencia multi-cloud muestra cómo estructuro ambas capas.",
     "statusLabel": "Arquitectura de Referencia Multi-Cloud · Código Abierto",
     "repoUrl": "https://github.com/AlessandroRLM/infraestructura-y-servicios-cloud",
     "repoLabel": "Revisar código en GitHub",
@@ -120,24 +120,24 @@
       {
         "name": "API modular en Go",
         "tech": "Go · Connect-go · Protobuf (buf) · pgx · sqlc · Redis",
-        "detail": "Monolito modular organizado por dominio (auth, IAM, catálogo, matrículas, notas, auditoría) sirviendo gRPC, gRPC-Web y HTTP/JSON en un mismo puerto, con interfaces de repositorio del lado del consumidor, SQL tipado, golangci-lint y tests unitarios por capa."
+        "detail": "Monolito modular organizado por dominio para auth, IAM, catálogo, matrículas, notas y auditoría. Sirve gRPC, gRPC-Web y HTTP/JSON en un solo puerto con interfaces de repositorio del lado del consumidor, SQL tipado, golangci-lint y pruebas unitarias por capa."
       },
       {
         "name": "IaC multi-cloud con Terraform",
         "tech": "Terraform · GCP (GKE, VPC, KMS, IAM) · AWS S3 DR",
-        "detail": "Módulos Terraform aprovisionando red VPC, GKE, claves KMS, IAM, Artifact Registry, Cloud Monitoring y scripts automatizados de respaldo y restauración cross-cloud en AWS S3 para recuperación ante desastres."
+        "detail": "Módulos Terraform para red VPC, GKE, claves KMS, IAM, Artifact Registry y Cloud Monitoring. Incluye scripts automatizados de respaldo y restauración cross-cloud hacia AWS S3 para recuperación ante desastres."
       },
       {
         "name": "Kubernetes y endurecimiento",
         "tech": "Kustomize · HPA · NetworkPolicy · StatefulSet · GMP",
-        "detail": "Overlays por entorno (dev, test, prod) con PostgreSQL StatefulSet, Redis, Ingress con TLS, Horizontal Pod Autoscaling, ResourceQuotas, NetworkPolicies y recolección con Google Managed Prometheus."
+        "detail": "Overlays para dev, test y prod con PostgreSQL StatefulSet, Redis, Ingress con TLS, Horizontal Pod Autoscaling, ResourceQuotas, NetworkPolicies y recolección con Google Managed Prometheus."
       }
     ],
-    "disclosure": "Alcance transparente: sistema académico/de referencia multi-cloud—sin tráfico comercial inventado. Cada módulo Go, test, archivo Terraform y manifiesto Kustomize está público en GitHub para inspección."
+    "disclosure": "Nota de alcance: este es un sistema académico de referencia sin tráfico comercial real. Cada módulo Go, prueba, archivo Terraform y manifiesto Kustomize está público en GitHub para revisión."
   },
   "work": {
     "title": "Más trabajo verificado y pruebas de ingeniería.",
-    "summary": "Pipelines cloud, seguridad en producción, perfilado empírico de rendimiento y operación full-stack.",
+    "summary": "Pipelines de entrega cloud, correcciones de seguridad en producción, perfilado empírico de rendimiento y operación full-stack.",
     "items": [
       {
         "id": "gcp-terraform",
@@ -148,8 +148,8 @@
         "statPrimary": "696s",
         "statSeparator": "/",
         "statSecondary": "81s",
-        "title": "Entrega cloud automatizada en GCP y validaciones 8× más rápidas",
-        "description": "Lideré técnicamente infraestructura multi-entorno en GCP (Terraform, Cloud Run y Cloud Workflows) con promoción automatizada staging a producción blue/green, entornos preview por PR, control IAM/PII verificado en CI, 19 alertas en producción y timeouts de escritura (>600 s) reducidos a 2 cargas atómicas.",
+        "title": "Entrega cloud automatizada en GCP y CI 8x más rápido",
+        "description": "Lideré infraestructura multi-entorno en GCP con Terraform sobre Cloud Run y Cloud Workflows, con promoción automática staging a producción blue/green, entornos preview por PR, reglas IAM y PII verificadas en CI y 19 alertas activas. Los timeouts de escritura mayores a 600 s bajaron a 2 cargas atómicas y las validaciones pre-push pasaron de 696 s a 81 s.",
         "footerLeft": "GCP · Terraform · Cloud Run · Cloud Workflows · CI/CD",
         "footerRight": "Producción"
       },
@@ -160,7 +160,7 @@
         "meta": "Ironside Fitness · Seguridad y Arquitectura",
         "badge": "Producción",
         "title": "Cierre de bypass auth en 3 días, API firmada y 43 ADRs",
-        "description": "Cerré una vulnerabilidad activa de bypass de autenticación en 3 días con comparación en tiempo constante (hmac.compare_digest, 437 tests en verde) y verificación TLS, lancé una app firmada con HMAC en Cloudflare Workers bajo arquitectura hexagonal y establecí 43 ADRs MADR (retirando 1.210 líneas de documentación obsoleta).",
+        "description": "Cerré un bypass activo de autenticación en producción en 3 días con comparación en tiempo constante usando hmac.compare_digest bajo 437 pruebas en verde, y corregí la validación TLS en XML-RPC. También publiqué una app firmada con HMAC en Cloudflare Workers bajo arquitectura hexagonal y redacté 43 ADRs MADR, retirando 1.210 líneas de documentación desactualizada.",
         "footerLeft": "TypeScript · Cloudflare Workers · Seguridad API · MADR",
         "footerRight": "Producción"
       },
@@ -173,8 +173,8 @@
         "statPrimary": "57.0 MB",
         "statSeparator": "·",
         "statSecondary": "46 ms",
-        "title": "70% menos memoria y búsqueda 17× más rápida",
-        "description": "Port experimental independiente en Linux AOT de SwitchHosts v4.3.0 (proyecto open-source original de oldj), validado con un oráculo diferencial de 68 casos. Redujo ~70% la memoria idle frente a Electron/Tauri (206.9 / 185.8 MB) y bajó búsquedas en 50.000 líneas de 798 ms a 46 ms.",
+        "title": "70 % menos memoria y búsqueda 17x más rápida",
+        "description": "Port experimental independiente en Linux AOT de SwitchHosts v4.3.0, proyecto original de oldj, validado contra un oráculo diferencial de 68 casos. La memoria idle bajó cerca de 70 % frente a Electron con 206,9 MB y Tauri con 185,8 MB, y la búsqueda en 50.000 líneas cayó de 798 ms a 46 ms.",
         "footerLeft": "Dart AOT · Perfilado · Experimento de Rendimiento",
         "repoUrl": "https://github.com/AlessandroRLM/switchhosts-flutter",
         "repoLabel": "Repositorio"
@@ -186,7 +186,7 @@
         "meta": "Bazar Matías · ERP a medida",
         "badge": "Full-stack",
         "title": "Plataforma operativa de inventario, ventas y proveedores",
-        "description": "ERP diseñado para operación comercial diaria: control transaccional de stock, proveedores, flujos de venta y reportes administrativos con Django/DRF, PostgreSQL, React, TypeScript y Docker.",
+        "description": "ERP minorista construido con Django/DRF, PostgreSQL, React, TypeScript y Docker. Cubre control transaccional de stock, gestión de proveedores, seguimiento de ventas y reportes administrativos.",
         "footerLeft": "Django · PostgreSQL · React · Docker",
         "repoUrl": "https://github.com/AlessandroRLM/BazarMatias",
         "repoLabel": "Repositorio"
@@ -195,20 +195,20 @@
   },
   "scope": {
     "title": "Dónde aporto más valor y qué quiero construir.",
-    "summary": "Enfocado principalmente en roles full-time de ingeniería backend y cloud (Remoto EE.UU./LatAm o híbrido en Santiago), con disponibilidad selectiva para proyectos freelance.",
+    "summary": "Busco principalmente roles full-time de ingeniería backend y cloud, remotos en EE.UU. o LatAm o híbridos en Santiago, con disponibilidad selectiva para proyectos freelance.",
     "tracks": [
       {
         "title": "Roles full-time de ingeniería (Prioridad)",
-        "description": "Busco equipos de backend, plataforma o infraestructura trabajando con Go, Python, TypeScript, GCP, Terraform o Kubernetes. Aporto criterio basado en fundamentos, pruebas orientadas a comportamiento y documentación técnica clara."
+        "description": "Busco sumarme a un equipo de backend, plataforma o infraestructura que trabaje con Go, Python, TypeScript, GCP, Terraform o Kubernetes. Aporto criterio técnico basado en fundamentos, pruebas orientadas a comportamiento y documentación escrita clara."
       },
       {
         "title": "Proyectos freelance (Secundario)",
-        "description": "Disponible para alcances acotados en backend y cloud: APIs resilientes e integraciones con terceros, auditorías de seguridad y latencia, e infraestructura reproducible en GCP con Terraform y CI/CD blue/green."
+        "description": "Tomo proyectos acotados de backend y cloud: APIs tolerantes a fallos, integraciones con terceros, endurecimiento de seguridad y latencia, e infraestructura reproducible en GCP con Terraform y CI/CD blue/green."
       }
     ],
     "stack": [
       {
-        "category": "Carril técnico principal",
+        "category": "Enfoque técnico principal",
         "items": "Go (Connect-go, sqlc, pgx), Google Cloud Platform (GKE, Cloud Run, Cloud Workflows), Terraform, Kubernetes (Kustomize), Docker, GitHub Actions"
       },
       {
@@ -223,29 +223,29 @@
   },
   "experience": {
     "title": "Experiencia en producción.",
-    "summary": "Más de 1 año con ownership técnico directo (295 PRs mergeados) en sistemas backend distribuidos, seguridad e infraestructura cloud en GCP.",
+    "summary": "Más de 1 año con responsabilidad técnica directa y 295 PRs mergeados en sistemas backend distribuidos, seguridad e infraestructura en GCP.",
     "entries": [
       {
-        "role": "Ingeniero de Software — Backend y Cloud",
+        "role": "Ingeniero de Software Backend y Cloud",
         "organization": "Ironside Fitness",
-        "period": "2025–Presente",
+        "period": "2025-Presente",
         "location": "Santiago, Chile (UTC-3)",
         "highlights": [
           {
-            "lead": "Backend e integraciones distribuidas:",
-            "body": "Refactoricé la sincronización de pre-órdenes entre Chile, Argentina y México con batching GraphQL y outbox transaccional con backoff y dead-letter (de ~25 minutos y ~1.400 llamadas REST/ciclo a 0.4–1.9 segundos; 8 defectos corregidos y 135 tests en verde)."
+            "lead": "Backend e integraciones distribuidas.",
+            "body": "Refactoricé la sincronización de preventas en Chile, Argentina y México con batching GraphQL por diferencias y un outbox transaccional. Las corridas bajaron de cerca de 25 minutos y 1.400 llamadas REST a entre 0,4 y 1,9 s, corrigiendo 8 bugs bajo 135 pruebas en verde."
           },
           {
-            "lead": "Plataforma cloud GCP y CI/CD:",
-            "body": "Lideré técnicamente infraestructura multi-entorno en GCP (Terraform, Cloud Run y Cloud Workflows) con promoción automatizada staging a producción blue/green, previews por PR, políticas IAM/PII verificadas en CI, 19 alertas en producción, timeouts de 600 s reducidos a 2 cargas atómicas y pre-push de 696 s a 81 s."
+            "lead": "Plataforma cloud GCP y CI/CD.",
+            "body": "Lideré infraestructura multi-entorno en GCP con Terraform sobre Cloud Run y Cloud Workflows, con promoción automática staging a producción blue/green, previews por PR, reglas IAM y PII verificadas en CI y 19 alertas activas. Los timeouts de escritura mayores a 600 s bajaron a 2 cargas atómicas y las validaciones pre-push pasaron de 696 s a 81 s."
           },
           {
-            "lead": "Arquitectura y seguridad de APIs:",
-            "body": "Cerré un bypass activo de autenticación en producción en 3 días (hmac.compare_digest, 437 tests en verde) y validación TLS; rediseñé una app de seguimiento firmada con HMAC en Cloudflare Workers (arquitectura hexagonal, máquina de estados y CAPTCHA fail-closed)."
+            "lead": "Arquitectura y seguridad de APIs.",
+            "body": "Cerré un bypass activo de autenticación en producción en 3 días con hmac.compare_digest bajo 437 pruebas en verde y corregí la validación TLS en XML-RPC. Rediseñé una app de seguimiento firmada con HMAC en Cloudflare Workers usando arquitectura hexagonal, máquina de estados y CAPTCHA con fallo cerrado."
           },
           {
-            "lead": "Confiabilidad, code review y estándares:",
-            "body": "Detecté antes de release sobreventa de stock y un fallo de caché de permisos multi-compañía (391 tests en verde), diagnostiqué una caída de 35 min por estampida de webhooks (~11.500 consultas/solicitud), establecí 43 ADRs MADR y configuré gates de CI/lint."
+            "lead": "Confiabilidad, revisiones y estándares.",
+            "body": "Detecté antes de release sobreventa de stock y un fallo de caché de permisos multi-compañía con 391 pruebas en verde. Diagnostiqué una caída de 35 minutos causada por una estampida de webhooks de unas 11.500 consultas por solicitud, redacté 43 ADRs MADR y configuré verificaciones automáticas de lint en CI."
           }
         ]
       }
@@ -254,7 +254,7 @@
   "contact": {
     "title": "Compárteme un rol o proyecto.",
     "summary": "Remoto EE.UU. / LatAm · Híbrido en Santiago (UTC-3) · Respuesta en ES o EN en menos de 24h.",
-    "intro": "Si buscas un ingeniero backend, Go o de infraestructura cloud para tu equipo—o apoyo acotado en APIs, integraciones o GCP/Terraform—envíame el enlace del rol o el contexto técnico y te responderé directamente.",
+    "intro": "Si buscas un ingeniero backend, Go o de infraestructura cloud, o necesitas apoyo acotado en una API, pipeline de sincronización o configuración de GCP con Terraform, envíame el enlace del rol o los detalles técnicos. Respondo directamente.",
     "channels": [
       {
         "label": "Email",
@@ -291,7 +291,7 @@
       "phoneLabel": "Teléfono (opcional)",
       "phonePlaceholder": "+56 9 ...",
       "messageLabel": "Detalles del rol o proyecto",
-      "messagePlaceholder": "Comparte el rol, stack, modalidad remota/híbrida o desafío técnico...",
+      "messagePlaceholder": "Comparte el rol, stack, modalidad remota o híbrida, o el desafío técnico...",
       "submitLabel": "Enviar mensaje"
     }
   },

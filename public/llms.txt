@@ -1,6 +1,6 @@
-# Alessandro López Medina — Backend & Cloud Systems Engineer
+# Alessandro López Medina | Backend & Cloud Systems Engineer
 
-> Backend & Cloud Systems Engineer based in Santiago, Chile (UTC-3), specializing in Go, Python, TypeScript, Google Cloud Platform (GCP), Terraform, and Kubernetes. Bilingual (Spanish native, English working proficiency). Focused primarily on full-time backend/cloud roles (Remote US / LatAm or hybrid in Santiago, Chile), with selective availability for freelance backend/cloud engagements.
+> Backend and cloud engineer based in Santiago, Chile (UTC-3), specializing in Go, Python, TypeScript, Google Cloud Platform (GCP), Terraform, and Kubernetes. Bilingual in Spanish (native) and English (working proficiency). Open to full-time backend and cloud roles (remote US/LatAm or hybrid in Santiago) and bounded freelance engagements.
 
 ## Canonical URLs
 
@@ -10,37 +10,37 @@
 - LinkedIn: https://www.linkedin.com/in/alessandro-lopez-medina
 - Email: alessandro.lopez.medina1@gmail.com
 
-## Engineering Philosophy (Mantra)
+## Engineering Philosophy
 
-Fundamentals before frameworks. Study established domain patterns and their historical tradeoffs deeply before inventing custom solutions; build custom architecture only where standard approaches genuinely fall short.
+Fundamentals before frameworks. Study established domain patterns and their tradeoffs before inventing custom solutions. Build custom architecture only where standard approaches fall short.
 
-## Core Target Lane vs. Supporting Context
+## Primary Technical Focus vs. Supporting Context
 
-- **Core Target Lane:** Go (`Connect-go`, `Protobuf`/`buf`, `sqlc`, `pgx`), Google Cloud Platform (`GKE`, `Cloud Run`, `Cloud Workflows`), `Terraform`, `Kubernetes` (`Kustomize`, `HPA`, `NetworkPolicy`), `Docker`, `GitHub Actions`, CI/CD.
-- **Daily Production Backend:** Python (`Django` / `DRF`), TypeScript, PostgreSQL, Redis, GraphQL, REST APIs, Cloudflare Workers, API security (`HMAC`, `RBAC`).
-- **Supporting Context (not primary role target):** Odoo ERP (production integration target), React / TanStack Start, Flutter / Dart AOT (independent profiling experiments).
+- Primary focus: Go (`Connect-go`, `Protobuf`/`buf`, `sqlc`, `pgx`), Google Cloud Platform (`GKE`, `Cloud Run`, `Cloud Workflows`), `Terraform`, `Kubernetes` (`Kustomize`, `HPA`, `NetworkPolicy`), `Docker`, `GitHub Actions`, CI/CD.
+- Daily production backend: Python (`Django`/`DRF`), TypeScript, PostgreSQL, Redis, GraphQL, REST APIs, Cloudflare Workers, API security (`HMAC`, `RBAC`).
+- Supporting context (not primary role target): Odoo ERP (production integration target), React/TanStack Start, Flutter/Dart AOT (independent profiling experiments).
 
 ## Flagship Production Case Study
 
-### Multi-Country E-Commerce ERP Sync — Ironside Fitness (2025–Present, Santiago, Chile)
-- **Bottleneck:** Pre-order synchronization across Chile, Argentina, and Mexico reprocessed the entire dataset on every run (~25 minutes) and failed fragilely on transient API errors.
-- **Pattern & Tradeoff:** Replaced full resyncs with diff-first GraphQL batching + a transactional outbox with exponential backoff and dead-letter recovery.
-- **Verified Outcome:** Reduced typical run duration from ~25 minutes (~1,400 redundant REST calls per cycle) to 0.4–1.9 seconds (>99.8% reduction), fixing 8 defects with 135 green tests.
+### Multi-Country E-Commerce ERP Sync, Ironside Fitness (2025 to Present, Santiago, Chile)
+- Bottleneck: Pre-order sync across Chile, Argentina, and Mexico reprocessed every exported variant every 30 minutes, sending about 1,400 REST calls per cycle. Each run took about 25 minutes and failed on transient network or API errors.
+- Pattern and tradeoff: Replaced full resyncs with diff-first GraphQL batching and a transactional outbox with exponential backoff and dead-letter recovery, avoiding a separate message broker.
+- Verified outcome: Typical runs dropped from about 25 minutes to 1.5 s in Chile, 1.9 s in Argentina, and 0.4 s in Mexico (over 99.8% reduction), fixing 8 bugs under 135 passing tests.
 
-## Featured Go + GCP + Terraform Reference Architecture
+## Featured Go, GCP, and Terraform Reference Architecture
 
-- **Multi-Cloud Academic System (`AlessandroRLM/infraestructura-y-servicios-cloud`):** Open-source multi-cloud reference architecture (GCP primary + AWS S3 disaster recovery).
-  - **Go Modular API:** Domain-sliced modular monolith (`auth`, `iam`, `catalog`, `enrollment`, `grades`, `reports`, `auditlogs`) using Connect-go + Protobuf (`buf`), `pgx` + `sqlc`, Redis, consumer-side repository interfaces, `golangci-lint`, and unit tests across layers.
-  - **Terraform IaC:** Modular GCP provisioning (`gke.tf`, `network.tf`, `iam.tf`, `kms.tf`, `monitoring.tf`, `registry.tf`, `snapshots.tf`, `storage.tf`) + automated AWS S3 cross-cloud backup/restore scripts.
-  - **Kubernetes:** Kustomize `base/` + `overlays/{dev,test,prod}`, PostgreSQL `StatefulSet`, `HPA`, `NetworkPolicy`, `ResourceQuota`, TLS `Ingress`, and Google Managed Prometheus (`PodMonitoring`).
-  - **Disclosure:** Academic/reference architecture (no fabricated live commercial traffic).
+- Multi-Cloud Academic System (`AlessandroRLM/infraestructura-y-servicios-cloud`): Open-source multi-cloud reference architecture with GCP primary and AWS S3 disaster recovery.
+  - Go modular API: Domain-sliced modular monolith (`auth`, `iam`, `catalog`, `enrollment`, `grades`, `reports`, `auditlogs`) using Connect-go, Protobuf (`buf`), `pgx`, `sqlc`, and Redis, with consumer-side repository interfaces, `golangci-lint`, and unit tests across layers.
+  - Terraform IaC: Modular GCP provisioning (`gke.tf`, `network.tf`, `iam.tf`, `kms.tf`, `monitoring.tf`, `registry.tf`, `snapshots.tf`, `storage.tf`) plus automated AWS S3 cross-cloud backup and restore scripts.
+  - Kubernetes: Kustomize `base/` and `overlays/{dev,test,prod}`, PostgreSQL `StatefulSet`, `HPA`, `NetworkPolicy`, `ResourceQuota`, TLS `Ingress`, and Google Managed Prometheus (`PodMonitoring`).
+  - Scope note: Academic reference architecture with no live commercial traffic.
   - Repository: https://github.com/AlessandroRLM/infraestructura-y-servicios-cloud
 
-## Additional Production & Open-Source Proof
+## Additional Production and Open-Source Proof
 
-- **GCP Cloud Platform & CI/CD (`Ironside Fitness`):** Technically led multi-environment GCP infrastructure (`Terraform`, `Cloud Run`, `Cloud Workflows`) with automated staging-to-prod blue/green releases, PR preview environments, IAM/PII policy enforcement verified in CI, 19 production freshness alerts, batch-write timeouts (>600 s) reduced to 2 atomic load jobs, and pre-push validation checks cut from 696 s to 81 s (295 merged PRs across company repos).
-- **Production Auth Hardening, Reviews & Architecture (`Ironside Fitness`):** Closed an active production auth-bypass flaw in 3 days (`hmac.compare_digest`, 437 green tests) and fixed unverified TLS checks, shipped an HMAC-signed order-tracking app on Cloudflare Workers (hexagonal architecture, state-machine API, fail-closed CAPTCHA), caught multi-company permission cache and stock overselling bugs pre-release (391 green tests), diagnosed a 35-minute webhook-stampede outage (~11,500 queries/request), and established 43 MADR ADRs (retiring 1,210 lines of stale docs).
-- **SwitchHosts Flutter (`AlessandroRLM/switchhosts-flutter`):** Independent Linux AOT port experiment of SwitchHosts v4.3.0 (original open-source project by `oldj`), validated against a 68-case differential test oracle. Cut idle `Private_Dirty` memory ~70% vs Electron/Tauri (`57.0 MB` vs `206.9 MB` / `185.8 MB`) and sped up 50,000-line search 17× (`798 ms` to `46 ms`).
+- GCP cloud platform and CI/CD (Ironside Fitness): Led multi-environment GCP infrastructure (`Terraform`, `Cloud Run`, `Cloud Workflows`) with automated staging-to-prod blue/green releases, PR previews, CI-checked IAM and PII rules, 19 production alerts, batch write timeouts over 600 s reduced to 2 atomic load jobs, and affected pre-push checks cut from 696 s to 81 s across 295 merged PRs.
+- Production security, reviews, and architecture (Ironside Fitness): Closed an active production auth-bypass bug in 3 days (`hmac.compare_digest`, 437 passing tests) and fixed unverified XML-RPC TLS checks. Shipped an HMAC-signed order-tracking app on Cloudflare Workers (hexagonal architecture, state-machine API, fail-closed CAPTCHA), caught multi-company permission cache and stock overselling bugs before release (391 passing tests), diagnosed a 35-minute webhook-stampede outage (~11,500 queries per request), and authored 43 MADR ADRs while retiring 1,210 lines of stale docs.
+- SwitchHosts Flutter (`AlessandroRLM/switchhosts-flutter`): Independent Linux AOT port experiment of SwitchHosts v4.3.0 (originally created by `oldj`), validated against a 68-case differential test oracle. Idle `Private_Dirty` memory dropped by about 70% (`57.0 MB` vs `206.9 MB` Electron and `185.8 MB` Tauri) and 50,000-line search fell from `798 ms` to `46 ms` (17x faster).
   - Repository: https://github.com/AlessandroRLM/switchhosts-flutter
-- **Bazar Matías — Custom ERP (`AlessandroRLM/BazarMatias`):** Inventory, sales, supplier, and admin operations platform built with Django/DRF, PostgreSQL, React, TypeScript, and Docker.
+- Bazar Matías Custom ERP (`AlessandroRLM/BazarMatias`): Custom retail ERP handling transactional stock control, suppliers, sales, and admin reporting with Django/DRF, PostgreSQL, React, TypeScript, and Docker.
   - Repository: https://github.com/AlessandroRLM/BazarMatias
