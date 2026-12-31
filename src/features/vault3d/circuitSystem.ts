@@ -740,14 +740,14 @@ function buildPrimaryTracePath(options: {
   const laneZ = 0.45 - Math.abs(normalized) * 0.16;
 
   // Exit vertically past upper/lower monocoque crown
-  const exitY = verticalSign * 1.14;
+  const exitY = verticalSign * 1.06;
 
-  // 45° chamfer fan out to clean callout endpoint
-  const tipX = normalized * 0.64 + (normalized === 0 ? 0.18 : 0);
-  const tipY = verticalSign * (1.42 + (slotIndex % 2) * 0.22);
+  // 45° chamfer fan out to clean callout endpoint (kept inside canvas margin)
+  const tipX = normalized * 0.62 + (normalized === 0 ? 0.18 : 0);
+  const tipY = verticalSign * (1.28 + (slotIndex % 2) * 0.16);
   const tipZ = laneZ * 0.85;
 
-  const bendY = exitY + verticalSign * 0.14;
+  const bendY = exitY + verticalSign * 0.12;
   const align: "left" | "right" = tipX < 0 ? "left" : "right";
 
   return {

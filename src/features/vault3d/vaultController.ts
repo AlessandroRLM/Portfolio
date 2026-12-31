@@ -67,8 +67,8 @@ export class VaultSceneController implements VaultControllerHandle {
 
     const palette = VAULT_PALETTES[options.initialTheme];
 
-    const width = Math.max(this.container.clientWidth, 280);
-    const height = Math.max(this.container.clientHeight, 340);
+    const width = Math.max(this.container.clientWidth, 240);
+    const height = Math.max(this.container.clientHeight, 220);
 
     // HalfFloatType HDR buffer unlocks Three.js r188 built-in setEffects() with native MSAA preserved
     this.renderer = new THREE.WebGLRenderer({
@@ -113,8 +113,8 @@ export class VaultSceneController implements VaultControllerHandle {
       options.initialTheme === "dark" ? 0.60 : 0.90;
 
     this.camera = new THREE.PerspectiveCamera(35, width / height, 0.1, 40);
-    this.camera.position.set(0, 0.25, 6.4);
-    this.camera.lookAt(0, 0, 0);
+    this.camera.position.set(0, 0.14, 6.95);
+    this.camera.lookAt(0, -0.02, 0);
 
     // Sculpted low-key architectural lighting — keeps obsidian dark and highlights razor-sharp
     this.hemiLight = new THREE.HemisphereLight(
@@ -170,9 +170,9 @@ export class VaultSceneController implements VaultControllerHandle {
 
   private syncSize(): void {
     const width = Math.max(this.container.clientWidth, 240);
-    const height = Math.max(this.container.clientHeight, 300);
+    const height = Math.max(this.container.clientHeight, 220);
     this.camera.aspect = width / height;
-    this.camera.position.z = width < 420 ? 7.35 : 6.45;
+    this.camera.position.z = width < 480 ? 7.85 : 6.95;
     this.camera.updateProjectionMatrix();
     this.renderer.setSize(width, height, false);
     this.labelRenderer.setSize(width, height);
