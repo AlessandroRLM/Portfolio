@@ -104,7 +104,7 @@
       {
         "label": "Verified result",
         "heading": "Sub-2-second runs with predictable failure recovery",
-        "body": "Typical sync runs dropped from ~25 minutes to 0.4–1.9 seconds in production across Chile, Argentina, and Mexico, turning a fragile overnight-style job into an observable, retry-safe integration."
+        "body": "Typical sync runs dropped from ~25 minutes (~1,400 redundant REST calls per cycle) to 0.4–1.9 seconds across Chile, Argentina, and Mexico, fixing 8 defects with 135 passing tests and turning a fragile job into a retry-safe integration."
       }
     ],
     "stack": "Python · GraphQL · Transactional Outbox · ERP Integration",
@@ -143,25 +143,25 @@
         "id": "gcp-terraform",
         "layout": "lead",
         "dotted": false,
-        "meta": "Ironside Fitness · Cloud & CI/CD",
+        "meta": "Ironside Fitness · Cloud Platform & CI/CD",
         "badge": "GCP · Terraform",
         "statPrimary": "696s",
         "statSeparator": "/",
         "statSecondary": "81s",
-        "title": "Zero-downtime GCP deploys and 8× faster pre-push checks",
-        "description": "Provisioned multi-environment Google Cloud Platform infrastructure (Cloud Run and Cloud Workflows) with Terraform, atomic blue/green releases, automated PR preview environments, and affected-target local validation.",
-        "footerLeft": "GCP · Terraform · Cloud Run · GitHub Actions",
+        "title": "Automated GCP platform delivery and 8× faster CI checks",
+        "description": "Technically led multi-environment GCP platform infrastructure (Terraform, Cloud Run, Cloud Workflows) with automated staging-to-prod blue/green releases, PR preview environments, IAM/PII policy enforcement verified in CI, 19 production freshness alerts, and batch-write timeouts (>600 s) reduced to 2 atomic load jobs.",
+        "footerLeft": "GCP · Terraform · Cloud Run · Cloud Workflows · CI/CD",
         "footerRight": "Production"
       },
       {
         "id": "architecture-adrs",
         "layout": "adrs",
         "dotted": true,
-        "meta": "Ironside Fitness · Security & APIs",
+        "meta": "Ironside Fitness · Security & Architecture",
         "badge": "Production",
-        "title": "Auth hardening, signed edge API, and 35 ADRs",
-        "description": "Patched a production authentication flaw using constant-time verification (hmac.compare_digest), shipped an HMAC-signed order-tracking app on Cloudflare Workers in hexagonal architecture with explicit state-machine APIs, and established 35 MADR architecture records.",
-        "footerLeft": "TypeScript · Cloudflare Workers · API Security",
+        "title": "3-day auth bypass fix, signed edge API, and 43 ADRs",
+        "description": "Closed an active production auth-bypass vulnerability in 3 days with constant-time verification (hmac.compare_digest, 437 green tests) plus TLS verification hardening, shipped an HMAC-signed Cloudflare Workers app in hexagonal architecture, and established 43 MADR ADRs (retiring 1,210 lines of stale docs).",
+        "footerLeft": "TypeScript · Cloudflare Workers · API Security · MADR",
         "footerRight": "Production"
       },
       {
@@ -223,7 +223,7 @@
   },
   "experience": {
     "title": "Production experience.",
-    "summary": "1+ year of full-ownership production engineering across distributed e-commerce systems, security, and GCP cloud infrastructure.",
+    "summary": "1+ year of full-ownership production engineering (295 merged PRs) across distributed backend systems, security, and GCP cloud infrastructure.",
     "entries": [
       {
         "role": "Software Engineer — Backend & Cloud",
@@ -233,19 +233,19 @@
         "highlights": [
           {
             "lead": "Backend & distributed integrations:",
-            "body": "Refactored multi-country pre-order sync across Chile, Argentina, and Mexico using diff-first GraphQL batching and a transactional outbox with backoff and dead-letter queues (~25 min down to 0.4–1.9 s)."
+            "body": "Refactored multi-country pre-order sync across Chile, Argentina, and Mexico using diff-first GraphQL batching and a transactional outbox with backoff and dead-letter queues (~25 min and ~1,400 REST calls/cycle down to 0.4–1.9 s; 8 defects fixed, 135 green tests)."
           },
           {
-            "lead": "GCP cloud & CI/CD:",
-            "body": "Provisioned multi-environment infrastructure with Terraform, Cloud Run, and Cloud Workflows using atomic blue/green releases and PR preview environments; cut pre-push validation checks from 696 s to 81 s."
+            "lead": "GCP cloud platform & CI/CD:",
+            "body": "Technically led multi-environment GCP infrastructure (Terraform, Cloud Run, Cloud Workflows) with automated staging-to-prod blue/green releases, PR previews, IAM/PII policy enforcement, 19 production alerts, 600 s write timeouts replaced by 2 atomic load jobs, and pre-push checks cut from 696 s to 81 s."
           },
           {
             "lead": "API architecture & security:",
-            "body": "Designed and shipped an HMAC-signed order-tracking app (state-machine backend API + TanStack Start frontend on Cloudflare Workers in hexagonal architecture with fail-closed CAPTCHA)."
+            "body": "Closed an active production auth-bypass flaw in 3 days (hmac.compare_digest, 437 green tests) and unverified TLS checks; redesigned an HMAC-signed order-tracking app on Cloudflare Workers (hexagonal architecture, state-machine API, fail-closed CAPTCHA)."
           },
           {
-            "lead": "Reliability & team standards:",
-            "body": "Patched a production authentication flaw with hmac.compare_digest, caught multi-company permission and overselling defects before release, and established 35 MADR architecture decision records."
+            "lead": "Reliability, code review & standards:",
+            "body": "Caught production-bound stock overselling and a multi-company permission cache bug pre-release (391 green tests on stacked release), diagnosed a 35-min webhook-stampede outage (~11,500 queries/req), established 43 MADR ADRs, and enforced CI/lint release gates."
           }
         ]
       }

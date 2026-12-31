@@ -104,7 +104,7 @@
       {
         "label": "Resultado verificado",
         "heading": "Ejecuciones bajo 2 segundos con recuperación predecible",
-        "body": "Las corridas habituales bajaron de ~25 minutos a 0.4–1.9 segundos en producción para Chile, Argentina y México, convirtiendo un proceso frágil en una integración observable y reintentable."
+        "body": "Las corridas habituales bajaron de ~25 minutos (~1.400 llamadas REST redundantes por ciclo) a 0.4–1.9 segundos en Chile, Argentina y México, corrigiendo 8 defectos con 135 pruebas en verde y logrando una integración reintentable y observable."
       }
     ],
     "stack": "Python · GraphQL · Outbox transaccional · Integración ERP",
@@ -143,25 +143,25 @@
         "id": "gcp-terraform",
         "layout": "lead",
         "dotted": false,
-        "meta": "Ironside Fitness · Cloud y CI/CD",
+        "meta": "Ironside Fitness · Plataforma Cloud y CI/CD",
         "badge": "GCP · Terraform",
         "statPrimary": "696s",
         "statSeparator": "/",
         "statSecondary": "81s",
-        "title": "Despliegues GCP sin caídas y validaciones 8× más rápidas",
-        "description": "Aprovisioné infraestructura multi-entorno en Google Cloud Platform (Cloud Run y Cloud Workflows) con Terraform, despliegues atómicos blue/green, entornos preview por PR y validación local por objetivos afectados.",
-        "footerLeft": "GCP · Terraform · Cloud Run · GitHub Actions",
+        "title": "Entrega cloud automatizada en GCP y validaciones 8× más rápidas",
+        "description": "Lideré técnicamente infraestructura multi-entorno en GCP (Terraform, Cloud Run y Cloud Workflows) con promoción automatizada staging a producción blue/green, entornos preview por PR, control IAM/PII verificado en CI, 19 alertas en producción y timeouts de escritura (>600 s) reducidos a 2 cargas atómicas.",
+        "footerLeft": "GCP · Terraform · Cloud Run · Cloud Workflows · CI/CD",
         "footerRight": "Producción"
       },
       {
         "id": "architecture-adrs",
         "layout": "adrs",
         "dotted": true,
-        "meta": "Ironside Fitness · Seguridad y APIs",
+        "meta": "Ironside Fitness · Seguridad y Arquitectura",
         "badge": "Producción",
-        "title": "Endurecimiento auth, API firmada en edge y 35 ADRs",
-        "description": "Corregí una vulnerabilidad de autenticación en producción con verificación en tiempo constante (hmac.compare_digest), lancé una plataforma firmada con HMAC en Cloudflare Workers bajo arquitectura hexagonal y máquina de estados, y establecí 35 registros MADR (ADRs).",
-        "footerLeft": "TypeScript · Cloudflare Workers · Seguridad API",
+        "title": "Cierre de bypass auth en 3 días, API firmada y 43 ADRs",
+        "description": "Cerré una vulnerabilidad activa de bypass de autenticación en 3 días con comparación en tiempo constante (hmac.compare_digest, 437 tests en verde) y verificación TLS, lancé una app firmada con HMAC en Cloudflare Workers bajo arquitectura hexagonal y establecí 43 ADRs MADR (retirando 1.210 líneas de documentación obsoleta).",
+        "footerLeft": "TypeScript · Cloudflare Workers · Seguridad API · MADR",
         "footerRight": "Producción"
       },
       {
@@ -223,7 +223,7 @@
   },
   "experience": {
     "title": "Experiencia en producción.",
-    "summary": "Más de 1 año con ownership técnico directo en sistemas backend de comercio electrónico, seguridad e infraestructura cloud en GCP.",
+    "summary": "Más de 1 año con ownership técnico directo (295 PRs mergeados) en sistemas backend distribuidos, seguridad e infraestructura cloud en GCP.",
     "entries": [
       {
         "role": "Ingeniero de Software — Backend y Cloud",
@@ -233,19 +233,19 @@
         "highlights": [
           {
             "lead": "Backend e integraciones distribuidas:",
-            "body": "Refactoricé la sincronización de pre-órdenes entre Chile, Argentina y México con batching GraphQL y outbox transaccional con backoff y dead-letter, pasando de ~25 minutos a 0.4–1.9 segundos."
+            "body": "Refactoricé la sincronización de pre-órdenes entre Chile, Argentina y México con batching GraphQL y outbox transaccional con backoff y dead-letter (de ~25 minutos y ~1.400 llamadas REST/ciclo a 0.4–1.9 segundos; 8 defectos corregidos y 135 tests en verde)."
           },
           {
-            "lead": "Cloud GCP y CI/CD:",
-            "body": "Aprovisioné entornos con Terraform, Cloud Run y Cloud Workflows usando despliegues atómicos blue/green y previews por PR; reduje validaciones pre-push de 696 s a 81 s."
+            "lead": "Plataforma cloud GCP y CI/CD:",
+            "body": "Lideré técnicamente infraestructura multi-entorno en GCP (Terraform, Cloud Run y Cloud Workflows) con promoción automatizada staging a producción blue/green, previews por PR, políticas IAM/PII verificadas en CI, 19 alertas en producción, timeouts de 600 s reducidos a 2 cargas atómicas y pre-push de 696 s a 81 s."
           },
           {
             "lead": "Arquitectura y seguridad de APIs:",
-            "body": "Diseñé e implementé una plataforma de seguimiento firmada con HMAC (API con máquina de estados + TanStack Start en Cloudflare Workers con arquitectura hexagonal y CAPTCHA fail-closed)."
+            "body": "Cerré un bypass activo de autenticación en producción en 3 días (hmac.compare_digest, 437 tests en verde) y validación TLS; rediseñé una app de seguimiento firmada con HMAC en Cloudflare Workers (arquitectura hexagonal, máquina de estados y CAPTCHA fail-closed)."
           },
           {
-            "lead": "Confiabilidad y estándares técnicos:",
-            "body": "Corregí una vulnerabilidad de autenticación en producción con hmac.compare_digest, detecté fallos de permisos multi-compañía y sobreventa antes de release y establecí 35 decisiones de arquitectura (ADRs)."
+            "lead": "Confiabilidad, code review y estándares:",
+            "body": "Detecté antes de release sobreventa de stock y un fallo de caché de permisos multi-compañía (391 tests en verde), diagnostiqué una caída de 35 min por estampida de webhooks (~11.500 consultas/solicitud), establecí 43 ADRs MADR y configuré gates de CI/lint."
           }
         ]
       }

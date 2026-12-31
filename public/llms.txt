@@ -25,7 +25,7 @@ Fundamentals before frameworks. Study established domain patterns and their hist
 ### Multi-Country E-Commerce ERP Sync — Ironside Fitness (2025–Present, Santiago, Chile)
 - **Bottleneck:** Pre-order synchronization across Chile, Argentina, and Mexico reprocessed the entire dataset on every run (~25 minutes) and failed fragilely on transient API errors.
 - **Pattern & Tradeoff:** Replaced full resyncs with diff-first GraphQL batching + a transactional outbox with exponential backoff and dead-letter recovery.
-- **Verified Outcome:** Reduced typical run duration from ~25 minutes to 0.4–1.9 seconds (>99.8% reduction).
+- **Verified Outcome:** Reduced typical run duration from ~25 minutes (~1,400 redundant REST calls per cycle) to 0.4–1.9 seconds (>99.8% reduction), fixing 8 defects with 135 green tests.
 
 ## Featured Go + GCP + Terraform Reference Architecture
 
@@ -38,8 +38,8 @@ Fundamentals before frameworks. Study established domain patterns and their hist
 
 ## Additional Production & Open-Source Proof
 
-- **GCP / Terraform Delivery & CI (`Ironside Fitness`):** Provisioned multi-environment GCP infrastructure (Cloud Run, Cloud Workflows) with Terraform, atomic blue/green releases, PR preview environments; reduced pre-push validation checks from 696 s to 81 s.
-- **Production Auth Hardening & Signed Edge API (`Ironside Fitness`):** Patched a production auth vulnerability with constant-time comparison (`hmac.compare_digest`), shipped an HMAC-signed order-tracking app on Cloudflare Workers (hexagonal architecture, state-machine API, fail-closed CAPTCHA), and established 35 MADR ADRs.
+- **GCP Cloud Platform & CI/CD (`Ironside Fitness`):** Technically led multi-environment GCP infrastructure (`Terraform`, `Cloud Run`, `Cloud Workflows`) with automated staging-to-prod blue/green releases, PR preview environments, IAM/PII policy enforcement verified in CI, 19 production freshness alerts, batch-write timeouts (>600 s) reduced to 2 atomic load jobs, and pre-push validation checks cut from 696 s to 81 s (295 merged PRs across company repos).
+- **Production Auth Hardening, Reviews & Architecture (`Ironside Fitness`):** Closed an active production auth-bypass flaw in 3 days (`hmac.compare_digest`, 437 green tests) and fixed unverified TLS checks, shipped an HMAC-signed order-tracking app on Cloudflare Workers (hexagonal architecture, state-machine API, fail-closed CAPTCHA), caught multi-company permission cache and stock overselling bugs pre-release (391 green tests), diagnosed a 35-minute webhook-stampede outage (~11,500 queries/request), and established 43 MADR ADRs (retiring 1,210 lines of stale docs).
 - **SwitchHosts Flutter (`AlessandroRLM/switchhosts-flutter`):** Independent Linux AOT port experiment of SwitchHosts v4.3.0 (original open-source project by `oldj`), validated against a 68-case differential test oracle. Cut idle `Private_Dirty` memory ~70% vs Electron/Tauri (`57.0 MB` vs `206.9 MB` / `185.8 MB`) and sped up 50,000-line search 17× (`798 ms` to `46 ms`).
   - Repository: https://github.com/AlessandroRLM/switchhosts-flutter
 - **Bazar Matías — Custom ERP (`AlessandroRLM/BazarMatias`):** Inventory, sales, supplier, and admin operations platform built with Django/DRF, PostgreSQL, React, TypeScript, and Docker.
